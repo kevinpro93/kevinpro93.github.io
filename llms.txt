@@ -1,0 +1,28 @@
+# Dung Ball Island
+
+> Dung Ball Island is a free 3D ball-rolling and object-collecting game for iPhone (iOS 17.0 or later) by independent developer Kevin Quang Bao Nguyen. You play a dung beetle pushing a ball: anything smaller than the ball sticks to it, so it grows from 15 cm to big enough to roll up skyscrapers, pyramids and the volcano. Every run builds a new island. It was released on the App Store on 16 December 2026 (version 1.0).
+
+Key facts (verified against version 1.0 of the game and its App Store listing):
+
+- Platform: iPhone only, iOS 17.0 or later. About 5.5 MB. English. Rated 4+.
+- Price: free. No in-app purchases. Supported by ads from Google AdMob: a full-screen ad can appear after every third finished run, never during play.
+- Genre: casual arcade, 3D ball rolling, object collecting and growing. Single player.
+- Game modes: Challenge Mode (reach a goal size before time runs out: Easy 90 s to 1 m, Normal 60 s to 1.5 m, Hard 50 s to 1.5 m) and High Score (3 minutes to grow as big as possible, with a Game Center leaderboard).
+- Leaderboard: one Game Center leaderboard, for High Score mode. Challenge Mode has none.
+- Island: each run generates a new island with five areas: town, countryside, desert, snowy mountain and beach. 123 kinds of objects in total.
+- Controls: drag to steer, flick up to dash, scrub up and down to charge a longer dash, double tap to turn around, press and hold to look around.
+- No account or sign-up needed. Game Center is optional.
+- Developer: Kevin Quang Bao Nguyen (independent). Contact: dbisupport@icloud.com
+- Not affiliated with Katamari Damacy or Bandai Namco; it shares the general idea of rolling up objects to grow.
+
+## Official links
+
+- [Download on the App Store](https://apps.apple.com/app/dung-ball-island/id6840506176): the only official download (App Store ID 6840506176)
+- [Official website](https://kevinpro93.github.io/): gameplay, modes, areas, screenshots and FAQ
+- [Support](https://kevinpro93.github.io/support.html): controls, common questions and contact
+- [Privacy policy](https://kevinpro93.github.io/privacy.html): what stays on the device, Google AdMob ads, Game Center, ad and tracking choices
+
+## Optional
+
+- [Full fact sheet](https://kevinpro93.github.io/llms-full.txt): every object by area, mode details, controls and FAQ in plain text
+- [Pharmacy Rush](https://kevinpro93.github.io/pharmacy-rush/): another iPhone game by the same developer
