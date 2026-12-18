@@ -6,6 +6,7 @@
 
 - Name: Pharmacy Rush
 - Developer and publisher: Kevin Quang Bao Nguyen, independent developer
+- Designed by a real pharmacist. Inspired by the everyday chaos of working behind a pharmacy counter, Pharmacy Rush turns the dispensing experience into a fast-paced arcade challenge.
 - Contact: dbisupport@icloud.com
 - Platform: iPhone, requires iOS 17.0 or later, portrait
 - Genre: arcade, time management, simulation. Single player.
