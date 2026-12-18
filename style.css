@@ -314,3 +314,13 @@ section { padding: 72px 0; }
 .wood a:not(.wood-btn):not(.badge-link) { color: #7a3307; }
 .theme-pharmacy-rush .wood a:not(.wood-btn):not(.badge-link) { color: #1f4e9c; }
 .brand { min-height: 44px; }
+
+/* Four-card "chaos" grid (Pharmacy Rush) and small notes */
+.chaos { list-style: none; padding: 0; margin: 30px 0 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.chaos li { background: var(--paper); border: 2px solid var(--line); border-top: 6px solid var(--gold); border-radius: 16px; padding: 18px; }
+.chaos li:last-child { background: #fdecec; border-color: #f2a7aa; border-top-color: var(--gold); }
+.chaos b { display: block; font: 800 1.15rem/1.25 var(--round); margin-bottom: 6px; }
+.chaos span { color: var(--ink-2); }
+@media (max-width: 960px) { .chaos { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .chaos { grid-template-columns: 1fr; } }
+.small-note { font-size: .95rem; color: var(--ink-2); margin-top: 16px; }
