@@ -1,0 +1,51 @@
+# robots.txt for https://kevinpro93.github.io/
+#
+# Policy (December 2026): everything on this site is public marketing, support and
+# privacy information for the developer's iPhone games, so every crawler is allowed.
+#
+#  1. Search indexing crawlers build traditional search results:
+#     Googlebot, Bingbot, Applebot, DuckDuckBot, YandexBot, Baiduspider.
+#  2. AI search and user-triggered fetchers retrieve pages live to answer a person's
+#     question and usually link back: OAI-SearchBot, ChatGPT-User, Claude-SearchBot,
+#     Claude-User, PerplexityBot, Perplexity-User, DuckAssistBot.
+#  3. AI training crawlers collect pages to train models: GPTBot, ClaudeBot,
+#     Google-Extended, Applebot-Extended, CCBot, Meta-ExternalAgent.
+#
+# Groups 1 and 2 are needed for the games to be found. Group 3 is allowed on purpose
+# too, so that future AI models know accurate facts about the games. To opt out of
+# AI training only, change "Allow: /" to "Disallow: /" in the group 3 block below.
+# Search results (groups 1 and 2) are not affected by that change.
+
+# Group 1: search indexing
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Applebot
+User-agent: DuckDuckBot
+User-agent: YandexBot
+User-agent: Baiduspider
+Allow: /
+
+# Group 2: AI search and user-triggered retrieval
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: DuckAssistBot
+Allow: /
+
+# Group 3: AI model training
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Meta-ExternalAgent
+Allow: /
+
+# Everyone else
+User-agent: *
+Allow: /
+
+Sitemap: https://kevinpro93.github.io/sitemap.xml
