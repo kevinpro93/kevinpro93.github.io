@@ -174,7 +174,7 @@ class Site:
 
     def person(self):
         return {"@type": "Person", "@id": f"{self.url}/#developer", "name": self.s["developer"],
-                "url": f"{self.url}/", "email": self.s["email"], "description": "Independent iPhone game developer."}
+                "url": f"{self.url}/", "email": self.s["email"], "description": "Pharmacist turned indie game developer, making games for iPhone."}
 
     def game_entity(self, g):
         e = {
@@ -368,7 +368,7 @@ class Site:
             lines.append(f"- [{g['name']} fact sheet]({self.url}{g['facts']}): full plain-text details")
             lines.append("")
         lines += ["## Developer", "",
-                  f"- {s['developer']}, independent developer. Contact: {s['email']}",
+                  f"- {s['developer']}, a pharmacist turned indie game developer. Contact: {s['email']}",
                   f"- [All games]({self.url}/)", "",
                   "## Optional", "",
                   f"- [Full fact sheets for every game]({self.url}/llms-full.txt)", ""]
