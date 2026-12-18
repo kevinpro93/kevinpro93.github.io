@@ -1,0 +1,70 @@
+# Pharmacy Rush
+
+> Fast arcade pharmacy game for iPhone by independent developer Kevin Quang Bao Nguyen. Facts are taken from version 1.0 of the game, the build submitted to the App Store. The game is a work of fiction made for fun: it is not a training tool and gives no medical or pharmaceutical advice. Official page: https://kevinpro93.github.io/pharmacy-rush/
+
+## At a glance
+
+- Name: Pharmacy Rush
+- Developer and publisher: Kevin Quang Bao Nguyen, independent developer
+- Contact: dbisupport@icloud.com
+- Platform: iPhone, requires iOS 17.0 or later, portrait
+- Genre: arcade, time management, simulation. Single player.
+- Game Center: one leaderboard for the final score.
+- Ads: one optional rewarded ad from Google AdMob. At the end of a shift you can choose to watch it to get 30 seconds back and keep going, once per shift. You never have to watch an ad to play.
+- No account or sign-up needed.
+- Website: https://kevinpro93.github.io/pharmacy-rush/  Support: https://kevinpro93.github.io/pharmacy-rush/support.html  Privacy: https://kevinpro93.github.io/pharmacy-rush/privacy.html
+
+## How it plays
+
+The player works a shift behind the counter of a 3D pharmacy. The shift clock starts at 60 seconds. Each prescription card shows a drug, a strength, a form (tablets or capsules) and a quantity, and has three steps:
+
+1. Pick the bottle: tap the stock bottle on the shelf that matches the card exactly: name, strength and form.
+2. Count: tablets pour into a tray with real physics. Sweep exactly the right number into the trough with the spatula ("Put 1 back" takes one out), then tap Dispense.
+3. Label: the label bobs up and down, then swings. Tap to set its height, then tap to set its tilt so it lines up with the dotted box on the vial. Perfect, great and good labels add 10, 5 or 2 seconds; a crooked or misplaced label costs time.
+
+Right answers add time and points, and being quick earns extra seconds. Mistakes take time away. The shift ends when the clock reaches zero.
+
+## Scoring
+
+The final score is the points earned during the shift plus 1,000 for every prescription filled. The best score is saved on the device and the final score is posted to the Game Center leaderboard when signed in.
+
+## How a shift gets harder
+
+As more prescriptions are filled, in roughly this order:
+
+- The shelf grows from 3 bottles, one more every 5 fills, up to 9 bottles on three shelves.
+- Quantities grow from 5, 10 or 15 to any count from 11 to 50.
+- The desk phone rings with patients' questions; answer and hang up to get back to work.
+- Look-alike drugs at other strengths appear on the shelf, then the same drug as tablets and as capsules.
+- The doctor's office calls to change the prescription mid-fill.
+- Stray pills from another bottle get mixed into the pour and must be kept out of the trough.
+- The lights can fail for a few seconds while the clock keeps running.
+- VIP prescriptions (controlled C-II drugs, about one in four): the clock runs faster and every penalty is doubled.
+
+Drug names use tall-man lettering for look-alike pairs (for example hydrOXYzine and hydrALAZINE), the way real stock bottles do. The catalogue has 101 drug names.
+
+## Other features
+
+- A 3D storefront and pharmacy built in SceneKit.
+- Music, sound effects and haptic feedback; each can be turned off in Options.
+- Pause any time.
+
+## Frequently asked questions
+
+Q: What is Pharmacy Rush?
+A: A fast arcade game for iPhone where you fill prescriptions against the clock: pick the right bottle, count the tablets and stick the label.
+
+Q: Is it a pharmacy training tool?
+A: No. It is a work of fiction made for fun. It is not a training tool and gives no medical or pharmaceutical advice.
+
+Q: What devices does it need?
+A: An iPhone with iOS 17.0 or later.
+
+Q: Does it have ads?
+A: Only one optional rewarded ad, offered at the end of a shift for 30 more seconds. You never have to watch an ad to play.
+
+Q: Is there a leaderboard?
+A: Yes, on Game Center.
+
+Q: Where do I get help?
+A: https://kevinpro93.github.io/pharmacy-rush/support.html or email dbisupport@icloud.com

@@ -1,0 +1,133 @@
+{
+  "site": {
+    "url": "https://kevinpro93.github.io",
+    "developer": "Kevin Quang Bao Nguyen",
+    "tagline": "Indie games for iPhone",
+    "email": "dbisupport@icloud.com",
+    "appStoreProviderToken": "129891833",
+    "copyrightYear": "2026"
+  },
+  "games": [
+    {
+      "slug": "dung-ball-island",
+      "name": "Dung Ball Island",
+      "path": "/dung-ball-island/",
+      "status": "available",
+      "appStoreId": "6840506176",
+      "appStoreSlug": "dung-ball-island",
+      "releaseDate": "2026-12-16",
+      "version": "1.0",
+      "price": "Free",
+      "priceValue": "0",
+      "priceCurrency": "CAD",
+      "fileSize": "5.5 MB",
+      "contentRating": "4+",
+      "platform": "iPhone",
+      "operatingSystem": "iOS 17.0 or later",
+      "languages": [
+        "English"
+      ],
+      "genre": [
+        "Casual",
+        "Arcade",
+        "Object collecting",
+        "Ball rolling"
+      ],
+      "applicationSubCategory": "Casual arcade",
+      "keywords": "dung beetle game, ball rolling game, object collecting game, 3D rolling game, casual arcade game, free iPhone game",
+      "tagline": "Small Beetle. BIG Adventure.",
+      "summary": "A 3D ball-rolling game for iPhone: push your dung ball over anything smaller than it, grow from seeds and snails to cows, cars and the volcano, on a new island every run.",
+      "description": "Dung Ball Island is a free 3D ball-rolling and object-collecting game for iPhone. You are a dung beetle pushing a ball: anything smaller than the ball sticks to it, so it grows from 15 cm, rolling up seeds and pebbles, to big enough to roll up lighthouses, pyramids, skyscrapers and the volcano. Every run builds a new island with a town, countryside, a desert, a snowy mountain and a beach.",
+      "icon": "/assets/icon-512.png",
+      "iconSmall": "/assets/img/icon-160",
+      "cardImage": "/assets/img/1-title",
+      "cardImageAlt": "Dung Ball Island title screen: a black dung beetle pushes a huge dung ball.",
+      "screenshots": [
+        "/assets/img/1-title-840.jpg",
+        "/assets/img/2-town-840.jpg",
+        "/assets/img/3-beach-840.jpg",
+        "/assets/img/4-desert-840.jpg",
+        "/assets/img/5-snow-840.jpg",
+        "/assets/img/6-countryside-840.jpg"
+      ],
+      "support": "/support.html",
+      "privacy": "/privacy.html",
+      "facts": "/dung-ball-island/facts.md",
+      "llms": [
+        "Free 3D ball-rolling and object-collecting game for iPhone (iOS 17.0 or later). About 5.5 MB, English, rated 4+. Released 16 December 2026 (version 1.0).",
+        "No in-app purchases. Supported by Google AdMob ads: a full-screen ad can appear after every third finished run, never during play.",
+        "Modes: Challenge Mode (Easy 90 s to reach 1 m, Normal 60 s to 1.5 m, Hard 50 s to 1.5 m) and High Score (3 minutes, Game Center leaderboard).",
+        "Each run generates a new island with five areas (town, countryside, desert, snowy mountain, beach) and 123 kinds of objects to roll up.",
+        "Controls: drag to steer, flick up to dash, scrub up and down to charge, double tap to turn around, press and hold to look around.",
+        "No account needed. Not affiliated with Katamari Damacy or Bandai Namco; it shares the general idea of rolling up objects to grow."
+      ],
+      "chips": [
+        "iPhone · iOS 17+",
+        "Game Center leaderboard",
+        "No account needed",
+        "5.5 MB"
+      ],
+      "ctaButton": "Start rolling, free"
+    },
+    {
+      "slug": "pharmacy-rush",
+      "name": "Pharmacy Rush",
+      "path": "/pharmacy-rush/",
+      "status": "coming-soon",
+      "appStoreId": null,
+      "appStoreSlug": "pharmacy-rush",
+      "releaseDate": null,
+      "version": "1.0",
+      "price": null,
+      "priceValue": null,
+      "priceCurrency": null,
+      "fileSize": null,
+      "contentRating": null,
+      "platform": "iPhone",
+      "operatingSystem": "iOS 17.0 or later",
+      "languages": [
+        "English"
+      ],
+      "genre": [
+        "Arcade",
+        "Simulation",
+        "Time management"
+      ],
+      "applicationSubCategory": "Arcade simulation",
+      "keywords": "pharmacy game, pharmacy simulator, time management game, arcade game for iPhone, pill counting game",
+      "tagline": "Fill fast. Fill right.",
+      "summary": "A fast arcade pharmacy game for iPhone: pick the right bottle, count the tablets, stick the label and keep the shift clock alive.",
+      "description": "Pharmacy Rush is a fast arcade game for iPhone set behind a pharmacy counter. Each prescription has three steps: tap the bottle that exactly matches the card, sweep the right number of tablets into the trough, then line up and stick the label. Right answers add time, mistakes take it away, and the shift ends when the clock reaches zero. It is a work of fiction made for fun, not a training tool, and gives no medical advice.",
+      "icon": "/assets/pharmacy-rush/icon-512.png",
+      "iconSmall": "/assets/pharmacy-rush/icon-160",
+      "cardImage": "/assets/pharmacy-rush/2-shelf",
+      "cardImageAlt": "Pharmacy Rush: a prescription card for amlodipine 2.5 mg above three look-alike stock bottles.",
+      "screenshots": [
+        "/assets/pharmacy-rush/1-title-840.jpg",
+        "/assets/pharmacy-rush/2-shelf-840.jpg",
+        "/assets/pharmacy-rush/3-count-840.jpg",
+        "/assets/pharmacy-rush/4-label-840.jpg",
+        "/assets/pharmacy-rush/5-times-up-840.jpg",
+        "/assets/pharmacy-rush/6-nine-bottles-840.jpg",
+        "/assets/pharmacy-rush/7-phone-840.jpg"
+      ],
+      "support": "/pharmacy-rush/support.html",
+      "privacy": "/pharmacy-rush/privacy.html",
+      "facts": "/pharmacy-rush/facts.md",
+      "llms": [
+        "Arcade pharmacy game for iPhone (requires iOS 17.0 or later), version 1.0. Single player, portrait.",
+        "Each prescription: pick the bottle that matches the card (name, strength and form), sweep the exact number of tablets into the trough, then set the label's height and tilt.",
+        "A shift starts with 60 seconds; right answers add time, mistakes take it away. Final score = points plus 1,000 for every prescription filled. Game Center leaderboard.",
+        "Gets harder as you fill: more bottles (up to 9), look-alike drug names, other strengths and forms, phone calls, doctor's office changes, stray pills, power failures and VIP rounds where the clock runs faster and mistakes cost double.",
+        "One optional rewarded ad (Google AdMob) at the end of a shift gives +30 seconds once per shift; you never have to watch an ad to play. No account needed.",
+        "A work of fiction made for fun. Not a training tool; gives no medical or pharmaceutical advice."
+      ],
+      "chips": [
+        "iPhone · iOS 17+",
+        "Game Center leaderboard",
+        "No account needed"
+      ],
+      "ctaButton": "Start your shift"
+    }
+  ]
+}
