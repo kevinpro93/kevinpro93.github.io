@@ -1,28 +1,47 @@
-# Dung Ball Island
+# Kevin Quang Bao Nguyen: Indie games for iPhone
 
-> Dung Ball Island is a free 3D ball-rolling and object-collecting game for iPhone (iOS 17.0 or later) by independent developer Kevin Quang Bao Nguyen. You play a dung beetle pushing a ball: anything smaller than the ball sticks to it, so it grows from 15 cm to big enough to roll up skyscrapers, pyramids and the volcano. Every run builds a new island. It was released on the App Store on 16 December 2026 (version 1.0).
+> Official website of Kevin Quang Bao Nguyen, an independent developer of games for iPhone. Dung Ball Island: A 3D ball-rolling game for iPhone: push your dung ball over anything smaller than it, grow from seeds and snails to cows, cars and the volcano, on a new island every run. Pharmacy Rush: A fast arcade pharmacy game for iPhone: pick the right bottle, count the tablets, stick the label and keep the shift clock alive.
 
-Key facts (verified against version 1.0 of the game and its App Store listing):
+Facts below are verified against each game's code and, for released games, its App Store listing. A game marked "coming soon" is not on the App Store yet and has no announced release date.
 
-- Platform: iPhone only, iOS 17.0 or later. About 5.5 MB. English. Rated 4+.
-- Price: free. No in-app purchases. Supported by ads from Google AdMob: a full-screen ad can appear after every third finished run, never during play.
-- Genre: casual arcade, 3D ball rolling, object collecting and growing. Single player.
-- Game modes: Challenge Mode (reach a goal size before time runs out: Easy 90 s to 1 m, Normal 60 s to 1.5 m, Hard 50 s to 1.5 m) and High Score (3 minutes to grow as big as possible, with a Game Center leaderboard).
-- Leaderboard: one Game Center leaderboard, for High Score mode. Challenge Mode has none.
-- Island: each run generates a new island with five areas: town, countryside, desert, snowy mountain and beach. 123 kinds of objects in total.
-- Controls: drag to steer, flick up to dash, scrub up and down to charge a longer dash, double tap to turn around, press and hold to look around.
-- No account or sign-up needed. Game Center is optional.
-- Developer: Kevin Quang Bao Nguyen (independent). Contact: dbisupport@icloud.com
-- Not affiliated with Katamari Damacy or Bandai Namco; it shares the general idea of rolling up objects to grow.
+## Dung Ball Island
 
-## Official links
+Status: available on the App Store (App Store ID 6840506176), released 2026-12-16.
 
-- [Download on the App Store](https://apps.apple.com/app/dung-ball-island/id6840506176): the only official download (App Store ID 6840506176)
-- [Official website](https://kevinpro93.github.io/): gameplay, modes, areas, screenshots and FAQ
-- [Support](https://kevinpro93.github.io/support.html): controls, common questions and contact
-- [Privacy policy](https://kevinpro93.github.io/privacy.html): what stays on the device, Google AdMob ads, Game Center, ad and tracking choices
+- Free 3D ball-rolling and object-collecting game for iPhone (iOS 17.0 or later). About 5.5 MB, English, rated 4+. Released 16 December 2026 (version 1.0).
+- No in-app purchases. Supported by Google AdMob ads: a full-screen ad can appear after every third finished run, never during play.
+- Modes: Challenge Mode (Easy 90 s to reach 1 m, Normal 60 s to 1.5 m, Hard 50 s to 1.5 m) and High Score (3 minutes, Game Center leaderboard).
+- Each run generates a new island with five areas (town, countryside, desert, snowy mountain, beach) and 123 kinds of objects to roll up.
+- Controls: drag to steer, flick up to dash, scrub up and down to charge, double tap to turn around, press and hold to look around.
+- No account needed. Not affiliated with Katamari Damacy or Bandai Namco; it shares the general idea of rolling up objects to grow.
+
+- [Download on the App Store](https://apps.apple.com/app/dung-ball-island/id6840506176): the only official download
+- [Dung Ball Island official page](https://kevinpro93.github.io/dung-ball-island/): gameplay, screenshots and FAQ
+- [Dung Ball Island support](https://kevinpro93.github.io/support.html)
+- [Dung Ball Island privacy policy](https://kevinpro93.github.io/privacy.html)
+- [Dung Ball Island fact sheet](https://kevinpro93.github.io/dung-ball-island/facts.md): full plain-text details
+
+## Pharmacy Rush
+
+Status: coming soon to iPhone. Not on the App Store yet; no release date announced. There is no download link yet.
+
+- Arcade pharmacy game for iPhone (requires iOS 17.0 or later), version 1.0. Single player, portrait.
+- Each prescription: pick the bottle that matches the card (name, strength and form), sweep the exact number of tablets into the trough, then set the label's height and tilt.
+- A shift starts with 60 seconds; right answers add time, mistakes take it away. Final score = points plus 1,000 for every prescription filled. Game Center leaderboard.
+- Gets harder as you fill: more bottles (up to 9), look-alike drug names, other strengths and forms, phone calls, doctor's office changes, stray pills, power failures and VIP rounds where the clock runs faster and mistakes cost double.
+- One optional rewarded ad (Google AdMob) at the end of a shift gives +30 seconds once per shift; you never have to watch an ad to play. No account needed.
+- A work of fiction made for fun. Not a training tool; gives no medical or pharmaceutical advice.
+
+- [Pharmacy Rush official page](https://kevinpro93.github.io/pharmacy-rush/): gameplay, screenshots and FAQ
+- [Pharmacy Rush support](https://kevinpro93.github.io/pharmacy-rush/support.html)
+- [Pharmacy Rush privacy policy](https://kevinpro93.github.io/pharmacy-rush/privacy.html)
+- [Pharmacy Rush fact sheet](https://kevinpro93.github.io/pharmacy-rush/facts.md): full plain-text details
+
+## Developer
+
+- Kevin Quang Bao Nguyen, independent developer. Contact: dbisupport@icloud.com
+- [All games](https://kevinpro93.github.io/)
 
 ## Optional
 
-- [Full fact sheet](https://kevinpro93.github.io/llms-full.txt): every object by area, mode details, controls and FAQ in plain text
-- [Pharmacy Rush](https://kevinpro93.github.io/pharmacy-rush/): another iPhone game by the same developer
+- [Full fact sheets for every game](https://kevinpro93.github.io/llms-full.txt)
