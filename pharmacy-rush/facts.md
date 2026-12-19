@@ -1,6 +1,6 @@
 # Pharmacy Rush
 
-> Fast arcade pharmacy game for iPhone by independent developer Kevin Quang Bao Nguyen. Facts are taken from version 1.0 of the game, the build submitted to the App Store. The game is a work of fiction made for fun: it is not a training tool and gives no medical or pharmaceutical advice. Official page: https://kevinpro93.github.io/pharmacy-rush/
+> Fast arcade pharmacy game for iPhone by independent developer Kevin Quang Bao Nguyen. Facts are taken from version 1.0 of the game (released on the App Store on 19 December 2026) and its App Store listing. The game is a work of fiction made for fun: it is not a training tool and gives no medical or pharmaceutical advice. Official page: https://kevinpro93.github.io/pharmacy-rush/
 
 ## At a glance
 
@@ -8,7 +8,9 @@
 - Developer and publisher: Kevin Quang Bao Nguyen, a pharmacist turned indie game developer
 - Designed by a real pharmacist. Inspired by the everyday chaos of working behind a pharmacy counter, Pharmacy Rush turns the dispensing experience into a fast-paced arcade challenge.
 - Contact: dbisupport@icloud.com
-- Platform: iPhone, requires iOS 17.0 or later, portrait
+- Platform: iPhone, requires iOS 17.0 or later, portrait. About 18.5 MB. English. Rated 12+.
+- Price: free. No in-app purchases.
+- Download: https://apps.apple.com/app/pharmacy-rush/id6842560988 (App Store ID 6842560988). This is the only official source.
 - Genre: arcade, time management, simulation. Single player.
 - Game Center: one leaderboard for the final score.
 - Ads: one optional rewarded ad from Google AdMob. At the end of a shift you can choose to watch it to get 30 seconds back and keep going, once per shift. You never have to watch an ad to play.
