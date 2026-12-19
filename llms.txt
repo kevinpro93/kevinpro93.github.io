@@ -2,7 +2,7 @@
 
 > Official website of Kevin Quang Bao Nguyen, an independent developer of games for iPhone. Dung Ball Island: A 3D ball-rolling game for iPhone: push your dung ball over anything smaller than it, grow from seeds and snails to cows, cars and the volcano, on a new island every run. Pharmacy Rush: A fast arcade pharmacy game for iPhone: pick the right bottle, count the tablets, stick the label and keep the shift clock alive.
 
-Facts below are verified against each game's code and, for released games, its App Store listing. A game marked "coming soon" is not on the App Store yet and has no announced release date.
+Facts below are verified against each game's code and, for released games, its App Store listing.
 
 ## Dung Ball Island
 
@@ -23,9 +23,9 @@ Status: available on the App Store (App Store ID 6840506176), released 2026-12-1
 
 ## Pharmacy Rush
 
-Status: coming soon to iPhone. Not on the App Store yet; no release date announced. There is no download link yet.
+Status: available on the App Store (App Store ID 6842560988), released 2026-12-19.
 
-- Arcade pharmacy game for iPhone (requires iOS 17.0 or later), version 1.0. Single player, portrait.
+- Free arcade pharmacy game for iPhone (requires iOS 17.0 or later), version 1.0, released 19 December 2026. About 18.5 MB, rated 12+. No in-app purchases. Single player, portrait.
 - Designed by a real pharmacist: the developer, Kevin Quang Bao Nguyen, is a pharmacist turned indie game developer. Inspired by the everyday chaos of working behind a pharmacy counter, Pharmacy Rush turns the dispensing experience into a fast-paced arcade challenge.
 - Each prescription: pick the bottle that matches the card (name, strength and form), sweep the exact number of tablets into the trough, then set the label's height and tilt.
 - A shift starts with 60 seconds; right answers add time, mistakes take it away. Final score = points plus 1,000 for every prescription filled. Game Center leaderboard.
@@ -33,6 +33,7 @@ Status: coming soon to iPhone. Not on the App Store yet; no release date announc
 - One optional rewarded ad (Google AdMob) at the end of a shift gives +30 seconds once per shift; you never have to watch an ad to play. No account needed.
 - A work of fiction made for fun. Not a training tool; gives no medical or pharmaceutical advice.
 
+- [Download on the App Store](https://apps.apple.com/app/pharmacy-rush/id6842560988): the only official download
 - [Pharmacy Rush official page](https://kevinpro93.github.io/pharmacy-rush/): gameplay, screenshots and FAQ
 - [Pharmacy Rush support](https://kevinpro93.github.io/pharmacy-rush/support.html)
 - [Pharmacy Rush privacy policy](https://kevinpro93.github.io/pharmacy-rush/privacy.html)
