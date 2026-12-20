@@ -8,10 +8,11 @@ Facts below are verified against each game's code and, for released games, its A
 
 Status: available on the App Store (App Store ID 6840506176), released 2026-12-16.
 
-- Free 3D ball-rolling and object-collecting game for iPhone (iOS 17.0 or later). About 5.5 MB, English, rated 4+. Released 16 December 2026 (version 1.0).
-- No in-app purchases. Supported by Google AdMob ads: a full-screen ad can appear after every third finished run, never during play.
-- Modes: Challenge Mode (Easy 90 s to reach 1 m, Normal 60 s to 1.5 m, Hard 50 s to 1.5 m) and High Score (3 minutes, Game Center leaderboard).
-- Each run generates a new island with five areas (town, countryside, desert, snowy mountain, beach) and 123 kinds of objects to roll up.
+- Free 3D ball-rolling and object-collecting game for iPhone (iOS 17.0 or later). About 15.2 MB, English, rated 4+. Released 16 December 2026; current version 1.1 (20 December 2026).
+- No in-app purchases. Supported by Google AdMob ads: a full-screen ad can appear after every third finished run, never during play; players can also choose to watch an ad to continue a run once for 15 extra seconds.
+- Modes: Challenge Mode (every level is 60 seconds: Easy and Normal to reach 1 m, Hard to reach 1.5 m; Easy starts with many more small objects) and High Score (3 minutes, Game Center leaderboard).
+- Each run generates a new island with five areas (town, countryside, desert, snowy mountain, beach), each with its own music, and 124 kinds of objects to roll up, including a rare spider.
+- Rollers (new in 1.1): play as the Classic black beetle or unlock Silver, Gold and a rare Spider; the spider moves faster in every direction but cannot dash. How each one unlocks is left for players to discover.
 - Controls: drag to steer, flick up to dash, scrub up and down to charge, double tap to turn around, press and hold to look around.
 - No account needed. Not affiliated with Katamari Damacy or Bandai Namco; it shares the general idea of rolling up objects to grow.
 

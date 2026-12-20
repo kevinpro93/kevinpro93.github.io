@@ -8,7 +8,7 @@
 
 Status: available on the App Store since 2026-12-16: https://apps.apple.com/app/dung-ball-island/id6840506176
 
-> Free 3D ball-rolling and object-collecting game for iPhone by independent developer Kevin Quang Bao Nguyen. Facts are taken from version 1.0 of the game (released 16 December 2026) and its App Store listing. Official page: https://kevinpro93.github.io/dung-ball-island/
+> Free 3D ball-rolling and object-collecting game for iPhone by independent developer Kevin Quang Bao Nguyen. Facts are taken from version 1.1 of the game (20 December 2026) and its App Store listing. Version 1.0 was released on 16 December 2026. Official page: https://kevinpro93.github.io/dung-ball-island/
 
 ## At a glance
 
@@ -18,9 +18,9 @@ Status: available on the App Store since 2026-12-16: https://apps.apple.com/app/
 - Platform: iPhone, iOS 17.0 or later (App Store lists it as "Only for iPhone")
 - Download: https://apps.apple.com/app/dung-ball-island/id6840506176 (App Store ID 6840506176). This is the only official source.
 - Price: free. No in-app purchases.
-- Ads: Google AdMob. A full-screen ad can appear after every third finished run, when the player leaves the results card. No ads during play. iOS asks for tracking permission; players in the EEA, UK and Switzerland get a consent form and can change it later in the game's Settings.
-- Size: about 5.5 MB. Language: English. Age rating: 4+.
-- Version 1.0, released 16 December 2026.
+- Ads: Google AdMob. A full-screen ad can appear after every third finished run, when the player leaves the results card. No ads during play. Players can also choose to watch a rewarded ad to continue a run once, for 15 extra seconds; the next full-screen ad is then skipped. iOS asks for tracking permission; players in the EEA, UK and Switzerland get a consent form and can change it later in the game's Settings.
+- Size: about 15.2 MB. Language: English. Age rating: 4+.
+- Version 1.1, released 20 December 2026 (first released 16 December 2026).
 - Genre: casual arcade; 3D ball rolling; object collecting and growing. Single player.
 - Game Center: one leaderboard (High Score mode).
 - No account or sign-up needed.
@@ -42,16 +42,21 @@ The controls are shown before the first run and can be reopened from Controls on
 ## Game modes
 
 Challenge Mode: grow the ball to the goal size before the clock runs out.
-- Easy: 90 seconds to reach 1 m
-- Normal: 60 seconds to reach 1.5 m
-- Hard: 50 seconds to reach 1.5 m
+Every level is 60 seconds (since 1.1).
+- Easy: reach 1 m, with many more small objects at the start
+- Normal: reach 1 m
+- Hard: reach 1.5 m
 No leaderboard.
 
 High Score: 3 minutes to grow as big as possible, with no goal. The final size is posted to the Game Center High Score leaderboard (shown in metres) if the player is signed in to Game Center. A "New record!" banner appears when the player beats their best size during a run. The best size is also saved on the device.
 
-## Areas and every collectible object (version 1.0)
+## Rollers (new in 1.1)
 
-123 kinds of objects in total. Each area has its own music, which changes as the player rolls between areas. Animals make sounds (moo, bark, quack, bleat) when picked up. Objects are listed from smallest to largest.
+Players roll as the Classic black beetle, and can unlock three more rollers: Silver, Gold and a rare Spider. The spider moves faster and as fast backwards and sideways as forwards, but it cannot dash. How each roller unlocks is deliberately left for players to discover. Pick a roller from Rollers on the title screen.
+
+## Areas and every collectible object (version 1.1)
+
+124 kinds of objects in total: the 123 below plus a rare spider that turns up only occasionally. Object sizes were made more consistent in 1.1. Each area has its own music, which changes as the player rolls between areas. Animals make sounds (moo, bark, quack, bleat) when picked up. Objects are listed from smallest to largest.
 
 ### Town (35 objects)
 
@@ -104,7 +109,7 @@ Q: What devices does it run on?
 A: iPhone with iOS 17.0 or later.
 
 Q: Is there an iPad or Android version?
-A: Dung Ball Island is currently available only for iPhone, from the App Store. The App Store lists version 1.0 as "Only for iPhone".
+A: Dung Ball Island is currently available only for iPhone, from the App Store. The App Store lists it as "Only for iPhone".
 
 Q: Can you compete with other players?
 A: Yes, on the Game Center High Score leaderboard. There is no multiplayer.
