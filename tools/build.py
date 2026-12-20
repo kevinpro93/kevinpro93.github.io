@@ -34,6 +34,7 @@ import json
 import os
 import re
 import subprocess
+import time
 import sys
 import urllib.request
 from datetime import date
@@ -457,7 +458,8 @@ def build():
 
 def lookup(app_id):
     for country in ("us", "ca", "gb", "au"):
-        url = f"https://itunes.apple.com/lookup?id={app_id}&country={country}"
+        # cache-buster: Apple's lookup is CDN-cached and can serve a previous version for hours
+        url = f"https://itunes.apple.com/lookup?id={app_id}&country={country}&nc={int(time.time())}"
         with urllib.request.urlopen(url, timeout=20) as r:
             d = json.load(r)
         if d.get("resultCount"):

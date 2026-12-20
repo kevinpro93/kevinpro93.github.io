@@ -76,12 +76,12 @@
       "status": "available",
       "appStoreId": "6842560988",
       "appStoreSlug": "pharmacy-rush",
-      "releaseDate": "2026-12-19",
-      "version": "1.0",
+      "releaseDate": "2026-12-18",
+      "version": "1.1",
       "price": "Free",
       "priceValue": "0",
       "priceCurrency": "USD",
-      "fileSize": "18.5 MB",
+      "fileSize": "29.7 MB",
       "contentRating": "12+",
       "platform": "iPhone",
       "operatingSystem": "iOS 17.0 or later",
@@ -116,7 +116,7 @@
       "privacy": "/pharmacy-rush/privacy.html",
       "facts": "/pharmacy-rush/facts.md",
       "llms": [
-        "Free arcade pharmacy game for iPhone (requires iOS 17.0 or later), version 1.0, released 19 December 2026. About 18.5 MB, rated 12+. No in-app purchases. Single player, portrait.",
+        "Free arcade pharmacy game for iPhone (requires iOS 17.0 or later). Released 18 December 2026; current version 1.1 (20 December 2026). About 29.7 MB, rated 12+. No in-app purchases. Single player, portrait.",
         "Designed by a real pharmacist: the developer, Kevin Quang Bao Nguyen, is a pharmacist turned indie game developer. Inspired by the everyday chaos of working behind a pharmacy counter, Pharmacy Rush turns the dispensing experience into a fast-paced arcade challenge.",
         "Each prescription: pick the bottle that matches the card (name, strength and form), sweep the exact number of tablets into the trough, then set the label's height and tilt.",
         "A shift starts with 60 seconds; right answers add time, mistakes take it away. Final score = points plus 1,000 for every prescription filled. Game Center leaderboard.",
@@ -128,7 +128,7 @@
         "iPhone · iOS 17+",
         "Game Center leaderboard",
         "No account needed",
-        "18.5 MB"
+        "29.7 MB"
       ],
       "ctaButton": "Start your shift"
     }
