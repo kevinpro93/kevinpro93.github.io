@@ -29,7 +29,7 @@ Status: available on the App Store (App Store ID 6842560988), released 2026-12-1
 - Designed by a real pharmacist: the developer, Kevin Quang Bao Nguyen, is a pharmacist turned indie game developer. Inspired by the everyday chaos of working behind a pharmacy counter, Pharmacy Rush turns the dispensing experience into a fast-paced arcade challenge.
 - Each prescription: pick the bottle that matches the card (name, strength and form), sweep the exact number of tablets into the trough, then set the label's height and tilt.
 - A shift starts with 60 seconds; right answers add time, mistakes take it away. Final score = points plus 1,000 for every prescription filled. Game Center leaderboard.
-- Gets harder as you fill: more bottles (up to 9), look-alike drug names, other strengths and forms, phone calls, doctor's office changes, stray pills, power failures and VIP rounds where the clock runs faster and mistakes cost double.
+- Gets harder as you fill: more bottles (up to 9), look-alike drug names, other strengths and forms, phone calls, doctor's office changes, walk-in vaccine patients (new in 1.1), stray pills, power failures and VIP rounds where the clock runs faster and mistakes cost double.
 - One optional rewarded ad (Google AdMob) at the end of a shift gives +30 seconds once per shift; you never have to watch an ad to play. No account needed.
 - A work of fiction made for fun. Not a training tool; gives no medical or pharmaceutical advice.
 

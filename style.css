@@ -326,3 +326,10 @@ section { padding: 72px 0; }
 .small-note { font-size: .95rem; color: var(--ink-2); margin-top: 16px; }
 .eyebrow { display: inline-block; margin: 0 0 14px; padding: 6px 14px; border-radius: 999px; background: #fff; border: 2px solid var(--wood-edge);
   font: 800 .92rem/1.2 var(--round); color: var(--wood-edge); letter-spacing: .02em; }
+/* "New in this version" highlight */
+.new-feature { display: grid; grid-template-columns: 170px 1fr; gap: 26px; align-items: center; margin-top: 28px; }
+.new-feature .phone { width: 170px; border-radius: 26px; padding: 5px; box-shadow: 0 10px 22px rgba(19, 36, 44, .2); }
+.new-feature .phone img { border-radius: 21px; }
+.new-feature h3 { font-size: 1.5rem; }
+.new-tag { display: inline-block; white-space: nowrap; margin: 0 0 8px; padding: 3px 12px; border-radius: 999px; background: var(--gold); color: #fff; font: 800 .8rem/1.4 var(--round); letter-spacing: .06em; text-transform: uppercase; }
+@media (max-width: 560px) { .new-feature { grid-template-columns: 1fr; gap: 18px; justify-items: center; text-align: center; } .new-feature .phone { width: 150px; border-radius: 22px; padding: 4px; } .new-feature .phone img { border-radius: 18px; } }
