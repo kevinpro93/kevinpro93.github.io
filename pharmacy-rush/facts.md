@@ -1,6 +1,6 @@
 # Pharmacy Rush
 
-> Fast arcade pharmacy game for iPhone by independent developer Kevin Quang Bao Nguyen. Facts are taken from version 1.0 of the game (released on the App Store on 19 December 2026) and its App Store listing. The game is a work of fiction made for fun: it is not a training tool and gives no medical or pharmaceutical advice. Official page: https://kevinpro93.github.io/pharmacy-rush/
+> Fast arcade pharmacy game for iPhone by independent developer Kevin Quang Bao Nguyen. Facts are taken from version 1.1 of the game and its App Store listing. It was first released on the App Store on 18 December 2026; version 1.1 followed on 20 December 2026. The game is a work of fiction made for fun: it is not a training tool and gives no medical or pharmaceutical advice. Official page: https://kevinpro93.github.io/pharmacy-rush/
 
 ## At a glance
 
@@ -8,7 +8,7 @@
 - Developer and publisher: Kevin Quang Bao Nguyen, a pharmacist turned indie game developer
 - Designed by a real pharmacist. Inspired by the everyday chaos of working behind a pharmacy counter, Pharmacy Rush turns the dispensing experience into a fast-paced arcade challenge.
 - Contact: dbisupport@icloud.com
-- Platform: iPhone, requires iOS 17.0 or later, portrait. About 18.5 MB. English. Rated 12+.
+- Platform: iPhone, requires iOS 17.0 or later, portrait. About 29.7 MB. English. Rated 12+.
 - Price: free. No in-app purchases.
 - Download: https://apps.apple.com/app/pharmacy-rush/id6842560988 (App Store ID 6842560988). This is the only official source.
 - Genre: arcade, time management, simulation. Single player.
@@ -37,16 +37,31 @@ As more prescriptions are filled, in roughly this order:
 
 - The shelf grows from 3 bottles, one more every 5 fills, up to 9 bottles on three shelves.
 - Quantities grow from 5, 10 or 15 to any count from 11 to 50.
-- The desk phone rings with patients' questions; answer and hang up to get back to work.
+- The desk phone rings with patients' questions; answer and hang up to get back to work. Hanging up on a patient too early costs 10 seconds.
 - Look-alike drugs at other strengths appear on the shelf, then the same drug as tablets and as capsules.
 - The doctor's office calls to change the prescription mid-fill.
+- Walk-in vaccine patients (new in 1.1, from 10 fills): a patient walks in mid-prescription and you go to the vaccine station. See below.
 - Stray pills from another bottle get mixed into the pour and must be kept out of the trough.
-- The lights can fail for a few seconds while the clock keeps running.
+- The lights can fail for a few seconds while the clock keeps running (from 60 fills in 1.1).
 - VIP prescriptions (controlled C-II drugs, about one in four): the clock runs faster and every penalty is doubled.
 
 Drug names use tall-man lettering for look-alike pairs (for example hydrOXYzine and hydrALAZINE), the way real stock bottles do. The catalogue has 101 drug names.
 
+## Walk-in vaccines (new in 1.1)
+
+From 10 fills, a patient can walk in for a vaccine in the middle of picking, counting or labelling. The camera moves to the vaccine station, where a 3D arm waits, and the shift clock keeps running the whole time. A vaccine is a rhythm sequence of seven targets: the four steps of the shot plus three extra circles.
+
+1. Swab the site: spin a finger round the site; every full turn adds points and a second.
+2. Needle in: tap the circle as its ring closes.
+3. Push the plunger: press and hold, then follow the ball along its track.
+4. Bandage on: tap the circle as its ring closes.
+
+A perfect hit adds 3 seconds, a good one 1 second; a miss costs 5 seconds. The rings speed up as the shift goes on. The first walk-in a player ever gets shows a hand demonstrating each gesture. Afterwards the game returns to the prescription exactly where it was left.
+
 ## Other features
+
+- First-time hints (new in 1.1): on the first prescription a hand points to the right bottle if you're stuck, and shows how to sweep with the spatula.
+- The leaderboard is a corner icon on the title screen once Game Center has signed in, and a button on the Time's up card.
 
 - A 3D storefront and pharmacy built in SceneKit.
 - Music, sound effects and haptic feedback; each can be turned off in Options.
