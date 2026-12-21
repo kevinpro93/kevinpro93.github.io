@@ -8,7 +8,7 @@
 - Developer and publisher: Kevin Quang Bao Nguyen, a pharmacist turned indie game developer
 - Designed by a real pharmacist. Inspired by the everyday chaos of working behind a pharmacy counter, Pharmacy Rush turns the dispensing experience into a fast-paced arcade challenge.
 - Contact: dbisupport@icloud.com
-- Platform: iPhone, requires iOS 17.0 or later, portrait. About 29.7 MB. English. Rated 12+.
+- Platform: iPhone, requires iOS 17.0 or later, portrait. About 29.7 MB. English. Rated 13+.
 - Price: free. No in-app purchases.
 - Download: https://apps.apple.com/app/pharmacy-rush/id6842560988 (App Store ID 6842560988). This is the only official source.
 - Genre: arcade, time management, simulation. Single player.
