@@ -29,7 +29,7 @@
 <link rel="icon" href="/assets/pharmacy-rush/icon-64.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="/assets/pharmacy-rush/icon-192.png">
 <link rel="alternate" type="text/plain" title="Pharmacy Rush fact sheet" href="/pharmacy-rush/facts.md">
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v=20261224">
 <!-- build:game-jsonld pharmacy-rush --><script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -202,8 +202,8 @@
       <ul>
         <li><a href="/">All games</a></li>
         <li><a href="#how-to-play">How to play</a></li>
-        <li><a href="#screenshots">Screenshots</a></li>
         <li><a href="#the-shift">The shift</a></li>
+        <li><a href="#vaccines">Vaccines</a></li>
         <li><a href="#faq">FAQ</a></li>
         <li><a href="/pharmacy-rush/support.html">Support</a></li>
       </ul>
@@ -220,8 +220,7 @@
         <p class="eyebrow">Designed by a real pharmacist</p>
         <h1 id="title" class="wordmark"><span>Pharmacy</span> <span>Rush</span></h1>
         <p class="tagline">Fill fast. <strong>Fill right.</strong></p>
-        <p class="lede">Inspired by the everyday chaos of working behind a pharmacy counter, Pharmacy Rush turns the dispensing experience into a fast-paced arcade challenge. Pick the right bottle, count the tablets, stick the label, and keep the shift clock alive for as long as you can.</p>
-        <p class="status-line"><!-- build:status-line pharmacy-rush -->Free on the App Store for iPhone.<!-- /build --></p>
+        <p class="lede">Inspired by the everyday chaos of working behind a pharmacy counter, Pharmacy Rush turns the dispensing experience into a fast-paced arcade challenge.</p>
         <div class="cta-row">
           <!-- build:cta pharmacy-rush badge web-hero --><a class="badge-link" href="https://apps.apple.com/app/pharmacy-rush/id6842560988?pt=129891833&amp;ct=web-hero&amp;mt=8" data-cta="hero">
           <img src="/assets/app-store-badge.svg" width="168" height="56" alt="Download Pharmacy Rush on the App Store">
@@ -231,105 +230,91 @@
         <ul class="facts" aria-label="At a glance"><!-- build:chips pharmacy-rush --><li>Free</li><li>iPhone · iOS 17+</li><li>Game Center leaderboard</li><li>No account needed</li><li>29.7 MB</li><!-- /build --></ul>
       </div>
       <div class="hero-art">
-        <div class="phone side">
-          <picture>
-            <source type="image/avif" srcset="/assets/pharmacy-rush/2-shelf-420.avif 420w, /assets/pharmacy-rush/2-shelf-840.avif 840w" sizes="(min-width: 861px) 220px, 190px">
-            <img src="/assets/pharmacy-rush/2-shelf-420.jpg" srcset="/assets/pharmacy-rush/2-shelf-420.jpg 420w, /assets/pharmacy-rush/2-shelf-840.jpg 840w" sizes="(min-width: 861px) 220px, 190px" width="420" height="913" alt="A prescription card for amlodipine 2.5 mg above three look-alike bottles: amLODIPine, LORazepam and aMILoride.">
-          </picture>
-        </div>
-        <div class="phone main">
-          <picture>
-            <source type="image/avif" srcset="/assets/pharmacy-rush/1-title-420.avif 420w, /assets/pharmacy-rush/1-title-840.avif 840w" sizes="(min-width: 861px) 270px, 230px">
-            <img src="/assets/pharmacy-rush/1-title-420.jpg" srcset="/assets/pharmacy-rush/1-title-420.jpg 420w, /assets/pharmacy-rush/1-title-840.jpg 840w" sizes="(min-width: 861px) 270px, 230px" width="420" height="913" fetchpriority="high" alt="Pharmacy Rush title screen: a 3D Speedy Pharmacy storefront and parking lot, with Start shift and Options buttons.">
-          </picture>
-        </div>
+        <div class="phone side"><picture><source type="image/avif" srcset="/assets/pharmacy-rush/3-count-420.avif 420w, /assets/pharmacy-rush/3-count-840.avif 840w" sizes="(min-width: 861px) 250px, 190px"><img src="/assets/pharmacy-rush/3-count-420.jpg" srcset="/assets/pharmacy-rush/3-count-420.jpg 420w, /assets/pharmacy-rush/3-count-840.jpg 840w" sizes="(min-width: 861px) 250px, 190px" width="420" height="913" alt="Counting tablets: a spatula sweeps white tablets across a green tray."></picture></div>
+        <div class="phone main"><picture><source type="image/avif" srcset="/assets/pharmacy-rush/1-title-420.avif 420w, /assets/pharmacy-rush/1-title-840.avif 840w" sizes="(min-width: 861px) 300px, 230px"><img src="/assets/pharmacy-rush/1-title-420.jpg" srcset="/assets/pharmacy-rush/1-title-420.jpg 420w, /assets/pharmacy-rush/1-title-840.jpg 840w" sizes="(min-width: 861px) 300px, 230px" width="420" height="913" fetchpriority="high" alt="Pharmacy Rush title screen: a 3D Speedy Pharmacy storefront and parking lot, with Start shift and Options buttons."></picture></div>
       </div>
     </div>
   </section>
 
   <section id="how-to-play" aria-labelledby="how-title">
     <div class="wrap">
-      <p class="kicker">How to play</p>
-      <h2 id="how-title">Three steps. One clock.</h2>
-      <p class="intro">Fill each prescription before the clock runs out. Get it right and you buy yourself more time. Get it wrong and the clock bites back.</p>
-      <ol class="steps">
+      <div class="head-row">
+        <h2 id="how-title">Three steps. One clock.</h2>
+        <p class="intro">Fill each prescription before the clock runs out. Get it right and you buy yourself more time. Get it wrong and the clock bites back.</p>
+      </div>
+      <ol class="closeups" id="screenshots">
         <li>
-          <div class="phone">
-            <picture><source type="image/avif" srcset="/assets/pharmacy-rush/2-shelf-420.avif 420w, /assets/pharmacy-rush/2-shelf-840.avif 840w" sizes="200px"><img src="/assets/pharmacy-rush/2-shelf-420.jpg" srcset="/assets/pharmacy-rush/2-shelf-420.jpg 420w, /assets/pharmacy-rush/2-shelf-840.jpg 840w" sizes="200px" width="420" height="913" loading="lazy" decoding="async" alt="Step one: three stock bottles on a shelf under the prescription card."></picture>
-          </div>
+          <div class="crop crop-shelf"><picture><source type="image/avif" srcset="/assets/pharmacy-rush/2-shelf-420.avif 420w, /assets/pharmacy-rush/2-shelf-840.avif 840w" sizes="(min-width: 861px) 350px, 92vw"><img src="/assets/pharmacy-rush/2-shelf-420.jpg" srcset="/assets/pharmacy-rush/2-shelf-420.jpg 420w, /assets/pharmacy-rush/2-shelf-840.jpg 840w" sizes="(min-width: 861px) 350px, 92vw" width="420" height="913" loading="lazy" decoding="async" alt="Three stock bottles with look-alike names side by side on the shelf."></picture></div>
           <h3>1. Pick the bottle</h3>
           <p>Find the one bottle that matches the card. Read carefully: some names look an awful lot alike.</p>
         </li>
         <li>
-          <div class="phone">
-            <picture><source type="image/avif" srcset="/assets/pharmacy-rush/3-count-420.avif 420w, /assets/pharmacy-rush/3-count-840.avif 840w" sizes="200px"><img src="/assets/pharmacy-rush/3-count-420.jpg" srcset="/assets/pharmacy-rush/3-count-420.jpg 420w, /assets/pharmacy-rush/3-count-840.jpg 840w" sizes="200px" width="420" height="913" loading="lazy" decoding="async" alt="Step two: white tablets in a green counting tray, with a spatula and the trough along the side."></picture>
-          </div>
+          <div class="crop crop-count"><picture><source type="image/avif" srcset="/assets/pharmacy-rush/3-count-420.avif 420w, /assets/pharmacy-rush/3-count-840.avif 840w" sizes="(min-width: 861px) 350px, 92vw"><img src="/assets/pharmacy-rush/3-count-420.jpg" srcset="/assets/pharmacy-rush/3-count-420.jpg 420w, /assets/pharmacy-rush/3-count-840.jpg 840w" sizes="(min-width: 861px) 350px, 92vw" width="420" height="913" loading="lazy" decoding="async" alt="White tablets scattered in a green counting tray, with a steel spatula."></picture></div>
           <h3>2. Count the tablets</h3>
           <p>Tablets tumble into the tray. Sweep the exact count into the trough with your spatula. Not one more.</p>
         </li>
         <li>
-          <div class="phone">
-            <picture><source type="image/avif" srcset="/assets/pharmacy-rush/4-label-420.avif 420w, /assets/pharmacy-rush/4-label-840.avif 840w" sizes="200px"><img src="/assets/pharmacy-rush/4-label-420.jpg" srcset="/assets/pharmacy-rush/4-label-420.jpg 420w, /assets/pharmacy-rush/4-label-840.jpg 840w" sizes="200px" width="420" height="913" loading="lazy" decoding="async" alt="Step three: a prescription label hovering over an amber vial, lined up with a dotted box."></picture>
-          </div>
+          <div class="crop crop-label"><picture><source type="image/avif" srcset="/assets/pharmacy-rush/4-label-420.avif 420w, /assets/pharmacy-rush/4-label-840.avif 840w" sizes="(min-width: 861px) 350px, 92vw"><img src="/assets/pharmacy-rush/4-label-420.jpg" srcset="/assets/pharmacy-rush/4-label-420.jpg 420w, /assets/pharmacy-rush/4-label-840.jpg 840w" sizes="(min-width: 861px) 350px, 92vw" width="420" height="913" loading="lazy" decoding="async" alt="A prescription label lined up with a dotted box on an amber vial."></picture></div>
           <h3>3. Stick the label</h3>
           <p>Time your taps to land the label straight on the vial. Perfect labels earn you precious seconds.</p>
         </li>
       </ol>
-      <div class="wood score-box">
-        <h3>How long can you last?</h3>
-        <p>Every prescription you fill pushes your score higher. Beat your best, then see how you rank on the Game Center leaderboard. Want the full rules? They're on the <a href="/pharmacy-rush/support.html">support page</a>.</p>
+    </div>
+  </section>
+
+  <section id="the-shift" class="night" aria-labelledby="shift-title">
+    <div class="wrap night-grid">
+      <div>
+        <h2 id="shift-title">Think you can handle the rush?</h2>
+        <p class="intro">Every shift gets tougher. Stay sharp as the pharmacy descends into chaos.</p>
+        <ul class="chaos" aria-label="What a shift throws at you">
+          <li><b>Tricky prescriptions</b><span>More bottles, look-alike medications and bigger counts.</span></li>
+          <li><b>Constant interruptions</b><span>Juggle ringing phones and unexpected prescription changes.</span></li>
+          <li><b>Unexpected chaos</b><span>Watch out for stray pills and sudden power failures.</span></li>
+          <li><b>VIP challenges</b><span>Faster clocks. Double penalties. No room for mistakes.</span></li>
+        </ul>
+      </div>
+      <div class="night-art">
+        <div class="phone back"><picture><source type="image/avif" srcset="/assets/pharmacy-rush/6-nine-bottles-420.avif 420w, /assets/pharmacy-rush/6-nine-bottles-840.avif 840w" sizes="(min-width: 861px) 230px, 40vw"><img src="/assets/pharmacy-rush/6-nine-bottles-420.jpg" srcset="/assets/pharmacy-rush/6-nine-bottles-420.jpg 420w, /assets/pharmacy-rush/6-nine-bottles-840.jpg 840w" sizes="(min-width: 861px) 230px, 40vw" width="420" height="913" loading="lazy" decoding="async" alt="Nine look-alike bottles crowd three shelves."></picture></div>
+        <div class="phone front"><picture><source type="image/avif" srcset="/assets/pharmacy-rush/7-phone-420.avif 420w, /assets/pharmacy-rush/7-phone-840.avif 840w" sizes="(min-width: 861px) 250px, 44vw"><img src="/assets/pharmacy-rush/7-phone-420.jpg" srcset="/assets/pharmacy-rush/7-phone-420.jpg 420w, /assets/pharmacy-rush/7-phone-840.jpg 840w" sizes="(min-width: 861px) 250px, 44vw" width="420" height="913" loading="lazy" decoding="async" alt="The desk phone rings in the middle of a prescription."></picture></div>
       </div>
     </div>
   </section>
 
-  <section id="screenshots" class="alt" aria-labelledby="shots-title">
-    <div class="wrap">
-      <p class="kicker">Screenshots</p>
-      <h2 id="shots-title">Behind the counter</h2>
-      <p class="intro">Real screenshots from Pharmacy Rush on iPhone. Swipe or scroll sideways to see them all.</p>
-      <ul class="gallery">
-        <li><figure><div class="phone"><picture><source type="image/avif" srcset="/assets/pharmacy-rush/1-title-420.avif 420w, /assets/pharmacy-rush/1-title-840.avif 840w" sizes="208px"><img src="/assets/pharmacy-rush/1-title-420.jpg" srcset="/assets/pharmacy-rush/1-title-420.jpg 420w, /assets/pharmacy-rush/1-title-840.jpg 840w" sizes="208px" width="420" height="913" loading="lazy" decoding="async" alt="Title screen with the Speedy Pharmacy storefront."></picture></div><figcaption>Clock in at the Speedy Pharmacy.</figcaption></figure></li>
-        <li><figure><div class="phone"><picture><source type="image/avif" srcset="/assets/pharmacy-rush/2-shelf-420.avif 420w, /assets/pharmacy-rush/2-shelf-840.avif 840w" sizes="208px"><img src="/assets/pharmacy-rush/2-shelf-420.jpg" srcset="/assets/pharmacy-rush/2-shelf-420.jpg 420w, /assets/pharmacy-rush/2-shelf-840.jpg 840w" sizes="208px" width="420" height="913" loading="lazy" decoding="async" alt="Three look-alike bottles on the shelf."></picture></div><figcaption>Pick the bottle that matches the card.</figcaption></figure></li>
-        <li><figure><div class="phone"><picture><source type="image/avif" srcset="/assets/pharmacy-rush/3-count-420.avif 420w, /assets/pharmacy-rush/3-count-840.avif 840w" sizes="208px"><img src="/assets/pharmacy-rush/3-count-420.jpg" srcset="/assets/pharmacy-rush/3-count-420.jpg 420w, /assets/pharmacy-rush/3-count-840.jpg 840w" sizes="208px" width="420" height="913" loading="lazy" decoding="async" alt="Tablets in the counting tray with the spatula."></picture></div><figcaption>Sweep the exact count into the trough.</figcaption></figure></li>
-        <li><figure><div class="phone"><picture><source type="image/avif" srcset="/assets/pharmacy-rush/4-label-420.avif 420w, /assets/pharmacy-rush/4-label-840.avif 840w" sizes="208px"><img src="/assets/pharmacy-rush/4-label-420.jpg" srcset="/assets/pharmacy-rush/4-label-420.jpg 420w, /assets/pharmacy-rush/4-label-840.jpg 840w" sizes="208px" width="420" height="913" loading="lazy" decoding="async" alt="Lining up the label on the vial."></picture></div><figcaption>Line the label up with the dotted box.</figcaption></figure></li>
-        <li><figure><div class="phone"><picture><source type="image/avif" srcset="/assets/pharmacy-rush/6-nine-bottles-420.avif 420w, /assets/pharmacy-rush/6-nine-bottles-840.avif 840w" sizes="208px"><img src="/assets/pharmacy-rush/6-nine-bottles-420.jpg" srcset="/assets/pharmacy-rush/6-nine-bottles-420.jpg 420w, /assets/pharmacy-rush/6-nine-bottles-840.jpg 840w" sizes="208px" width="420" height="913" loading="lazy" decoding="async" alt="Nine bottles on three shelves for a prednisone 20 mg prescription."></picture></div><figcaption>It only gets busier.</figcaption></figure></li>
-        <li><figure><div class="phone"><picture><source type="image/avif" srcset="/assets/pharmacy-rush/7-phone-420.avif 420w, /assets/pharmacy-rush/7-phone-840.avif 840w" sizes="208px"><img src="/assets/pharmacy-rush/7-phone-420.jpg" srcset="/assets/pharmacy-rush/7-phone-420.jpg 420w, /assets/pharmacy-rush/7-phone-840.jpg 840w" sizes="208px" width="420" height="913" loading="lazy" decoding="async" alt="The desk phone ringing with an incoming call mid-prescription."></picture></div><figcaption>The phone always rings at the worst time.</figcaption></figure></li>
-        <li><figure><div class="phone"><picture><source type="image/avif" srcset="/assets/pharmacy-rush/8-vaccine-420.avif 420w, /assets/pharmacy-rush/8-vaccine-840.avif 840w" sizes="208px"><img src="/assets/pharmacy-rush/8-vaccine-420.jpg" srcset="/assets/pharmacy-rush/8-vaccine-420.jpg 420w, /assets/pharmacy-rush/8-vaccine-840.jpg 840w" sizes="208px" width="420" height="913" loading="lazy" decoding="async" alt="A walk-in vaccine at the vaccine station."></picture></div><figcaption>New: a walk-in needs a vaccine. Now.</figcaption></figure></li>
-        <li><figure><div class="phone"><picture><source type="image/avif" srcset="/assets/pharmacy-rush/5-times-up-420.avif 420w, /assets/pharmacy-rush/5-times-up-840.avif 840w" sizes="208px"><img src="/assets/pharmacy-rush/5-times-up-420.jpg" srcset="/assets/pharmacy-rush/5-times-up-420.jpg 420w, /assets/pharmacy-rush/5-times-up-840.jpg 840w" sizes="208px" width="420" height="913" loading="lazy" decoding="async" alt="Time's up card showing a score of 1,160, with options to watch an ad for 30 more seconds or play again."></picture></div><figcaption>Time's up: your score and your best.</figcaption></figure></li>
-      </ul>
+  <section id="vaccines" class="spotlight" aria-labelledby="vax-title">
+    <div class="wrap spotlight-grid">
+      <div class="crop crop-vaccine"><picture><source type="image/avif" srcset="/assets/pharmacy-rush/8-vaccine-420.avif 420w, /assets/pharmacy-rush/8-vaccine-840.avif 840w" sizes="(min-width: 861px) 520px, 92vw"><img src="/assets/pharmacy-rush/8-vaccine-420.jpg" srcset="/assets/pharmacy-rush/8-vaccine-420.jpg 420w, /assets/pharmacy-rush/8-vaccine-840.jpg 840w" sizes="(min-width: 861px) 520px, 92vw" width="420" height="913" loading="lazy" decoding="async" alt="A walk-in vaccine: a patient&#39;s arm at the vaccine station with a tap circle on the shoulder."></picture></div>
+      <div>
+        <p class="new-tag">New in version 1.1</p>
+        <h2 id="vax-title">Walk-in vaccines</h2>
+        <p class="intro">A patient walks in for a shot, right in the middle of a prescription. Swab, inject, bandage, and get back to the counter. The clock doesn't stop for anyone.</p>
+      </div>
     </div>
   </section>
 
-  <section id="the-shift" aria-labelledby="shift-title">
+  <section class="score" aria-labelledby="score-title">
     <div class="wrap">
-      <p class="kicker">The shift</p>
-      <h2 id="shift-title">Think you can handle the rush?</h2>
-      <p class="intro">Every shift gets tougher. Stay sharp as the pharmacy descends into chaos.</p>
-      <ul class="chaos" aria-label="What a shift throws at you">
-        <li><b>Tricky prescriptions</b><span>More bottles, look-alike medications and bigger counts.</span></li>
-        <li><b>Constant interruptions</b><span>Juggle ringing phones and unexpected prescription changes.</span></li>
-        <li><b>Unexpected chaos</b><span>Watch out for stray pills and sudden power failures.</span></li>
-        <li><b>VIP challenges</b><span>Faster clocks. Double penalties. No room for mistakes.</span></li>
-      </ul>
-      <div class="new-feature wood">
-        <div class="phone"><picture><source type="image/avif" srcset="/assets/pharmacy-rush/8-vaccine-420.avif 420w, /assets/pharmacy-rush/8-vaccine-840.avif 840w" sizes="170px"><img src="/assets/pharmacy-rush/8-vaccine-420.jpg" srcset="/assets/pharmacy-rush/8-vaccine-420.jpg 420w, /assets/pharmacy-rush/8-vaccine-840.jpg 840w" sizes="170px" width="420" height="913" loading="lazy" decoding="async" alt="A walk-in vaccine: a patient's arm at the vaccine station with a tap circle on the shoulder and four steps listed below."></picture></div>
+      <h2 id="score-title">How long can you last?</h2>
+      <p class="intro">Every prescription you fill pushes your score higher. Beat your best, then see how you rank on the Game Center leaderboard.</p>
+      <p>Want the full rules? They're on the <a href="/pharmacy-rush/support.html">support page</a>.</p>
+    </div>
+  </section>
+
+  <section id="developer" aria-labelledby="dev-title">
+    <div class="wrap">
+      <div class="dev">
+        <picture><source type="image/avif" srcset="/assets/pharmacy-rush/icon-160.avif"><img src="/assets/pharmacy-rush/icon-160.jpg" width="96" height="96" loading="lazy" decoding="async" alt="Pharmacy Rush app icon: a Speedy Pharmacy storefront under a red and white capsule."></picture>
         <div>
-          <p class="new-tag">New in version 1.1</p>
-          <h3>Walk-in vaccines</h3>
-          <p>A patient walks in for a shot, right in the middle of a prescription. Swab, inject, bandage, and get back to the counter. The clock doesn't stop for anyone.</p>
+          <h2 id="dev-title">Designed by a real pharmacist</h2>
+          <p>Pharmacy Rush is made by <strong>Kevin Quang Bao Nguyen</strong>, a pharmacist turned indie game developer. Questions and ideas are welcome at <a href="mailto:dbisupport@icloud.com">dbisupport@icloud.com</a>.</p>
+          <p>Also by the same developer: <a href="/dung-ball-island/">Dung Ball Island</a>, a 3D ball-rolling game for iPhone. See <a href="/">all games</a>.</p>
         </div>
       </div>
-      <ul class="features" aria-label="More features">
-        <li><b>A whole 3D pharmacy</b><span>From the parking lot to the counting tray.</span></li>
-        <li><b>Game Center leaderboard</b><span>Prove you're the fastest pharmacist around.</span></li>
-        <li><b>No account needed</b><span>Open it and start your shift.</span></li>
-      </ul>
     </div>
   </section>
 
   <section id="faq" class="alt" aria-labelledby="faq-title">
     <div class="wrap">
-      <p class="kicker">FAQ</p>
       <h2 id="faq-title">Questions about Pharmacy Rush</h2>
       <div class="faq">
         <article>
@@ -362,20 +347,6 @@
         </article>
       </div>
       <p class="disclaimer"><strong>Please note:</strong> Pharmacy Rush is a work of fiction made for fun. It is not a training tool and gives no medical or pharmaceutical advice. More help is on the <a href="/pharmacy-rush/support.html">support page</a>.</p>
-    </div>
-  </section>
-
-  <section id="developer" aria-labelledby="dev-title">
-    <div class="wrap">
-      <div class="dev">
-        <picture><source type="image/avif" srcset="/assets/pharmacy-rush/icon-160.avif"><img src="/assets/pharmacy-rush/icon-160.jpg" width="96" height="96" loading="lazy" decoding="async" alt="Pharmacy Rush app icon: a Speedy Pharmacy storefront under a red and white capsule."></picture>
-        <div>
-          <p class="kicker">Behind the game</p>
-          <h2 id="dev-title">Designed by a real pharmacist</h2>
-          <p>Inspired by the everyday chaos of working behind a pharmacy counter, Pharmacy Rush turns the dispensing experience into a fast-paced arcade challenge. It's made by <strong>Kevin Quang Bao Nguyen</strong>, a pharmacist turned indie game developer. Questions and ideas are welcome at <a href="mailto:dbisupport@icloud.com">dbisupport@icloud.com</a>.</p>
-          <p>Also by the same developer: <a href="/dung-ball-island/">Dung Ball Island</a>, a 3D ball-rolling game for iPhone. See <a href="/">all games</a>.</p>
-        </div>
-      </div>
     </div>
   </section>
 

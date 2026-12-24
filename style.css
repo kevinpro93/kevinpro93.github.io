@@ -334,3 +334,86 @@ section { padding: 72px 0; }
 .new-tag { display: inline-block; white-space: nowrap; margin: 0 0 8px; padding: 3px 12px; border-radius: 999px; background: var(--gold); color: #fff; font: 800 .8rem/1.4 var(--round); letter-spacing: .06em; text-transform: uppercase; }
 @media (max-width: 560px) { .new-feature { grid-template-columns: 1fr; gap: 18px; justify-items: center; text-align: center; } .new-feature .phone { width: 150px; border-radius: 22px; padding: 4px; } .new-feature .phone img { border-radius: 18px; } }
 .theme-dung-ball-island .new-tag { color: var(--outline); }
+
+/* ======================================================================
+   Pharmacy Rush landing page: big gameplay close-ups instead of small phones.
+   Scoped to the page body, because the home page's game card shares the theme class.
+   ====================================================================== */
+body.theme-pharmacy-rush .site-head { background: rgba(255, 255, 255, .95); }
+body.theme-pharmacy-rush .site-nav a:hover, body.theme-pharmacy-rush .site-nav a[aria-current="page"] { background: #e3ecf7; }
+body.theme-pharmacy-rush .site-foot { background: #13242c; color: #dbe6ec; }
+body.theme-pharmacy-rush .site-foot a { color: #a9cbff; }
+body.theme-pharmacy-rush .site-foot .foot-brand { color: #fff; }
+body.theme-pharmacy-rush .site-foot .foot-h, body.theme-pharmacy-rush .site-foot small { color: #a8bac4; }
+body.theme-pharmacy-rush section { padding: 88px 0; }
+body.theme-pharmacy-rush section h2 { font-size: clamp(2rem, 4.6vw, 3.1rem); font-weight: 900; letter-spacing: -.02em; text-wrap: balance; }
+
+/* Hero */
+body.theme-pharmacy-rush .hero { padding: 40px 0 0; }
+body.theme-pharmacy-rush .hero-grid { align-items: center; }
+body.theme-pharmacy-rush .hero-copy { padding: 24px 0 112px; }
+body.theme-pharmacy-rush .facts { gap: 4px 0; margin-top: 18px; }
+body.theme-pharmacy-rush .facts li { background: none; border: 0; border-radius: 0; padding: 0; color: var(--ink-2); }
+body.theme-pharmacy-rush .facts li:not(:last-child)::after { content: "·"; margin: 0 8px; }
+@media (min-width: 861px) {
+  body.theme-pharmacy-rush .hero-art { min-height: 600px; }
+  body.theme-pharmacy-rush .hero-art .phone.main { width: 300px; margin-left: -70px; bottom: -84px; }
+  body.theme-pharmacy-rush .hero-art .phone.side { width: 250px; margin-left: -250px; bottom: -110px; }
+}
+
+/* Close-ups: the full screenshots, cropped to the action */
+.head-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 48px; align-items: end; }
+.head-row h2, .head-row .intro { margin: 0; }
+.crop { overflow: hidden; border-radius: 24px; background: #e6ebed; }
+.crop img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.crop-shelf img { object-position: 50% 66%; }
+.crop-count img { object-position: 50% 52%; }
+.crop-label img { object-position: 50% 53%; }
+.crop-vaccine img { aspect-ratio: 1; object-position: 50% 61%; }
+.closeups { list-style: none; padding: 0; margin: 44px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+.closeups h3 { font-size: 1.45rem; margin: 20px 0 6px; }
+.closeups p { color: var(--ink-2); margin: 0; }
+
+/* The shift: lights down */
+.night { background: #13242c; color: #fff; overflow: hidden; }
+.night-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px; align-items: center; }
+.night .chaos { grid-template-columns: 1fr 1fr; gap: 28px 32px; margin-top: 36px; }
+.night .chaos li, .night .chaos li:last-child { background: none; border: 0; border-radius: 0; padding: 0; }
+.night .chaos b { font-size: 1.25rem; }
+.night .chaos span { color: #c3d1d9; }
+.night-art { position: relative; height: 520px; }
+.night-art .phone { position: absolute; box-shadow: 0 24px 50px rgba(0, 0, 0, .45); }
+.night-art .back { width: 230px; left: 0; top: -40px; transform: rotate(-6deg); }
+.night-art .front { width: 250px; right: 0; top: 40px; transform: rotate(5deg); }
+
+/* New in this version */
+.spotlight { background: #fff; }
+.spotlight-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+.spotlight .new-tag { margin-bottom: 14px; }
+
+.score { background: #1f4e9c; color: #fff; text-align: center; }
+.score .intro { margin-inline: auto; max-width: 36em; }
+.score p { margin-bottom: 0; }
+.score p + p { margin-top: 12px; }
+.score a { color: #fff; }
+
+/* FAQ: a plain two-column list */
+body.theme-pharmacy-rush .faq { gap: 0 56px; }
+body.theme-pharmacy-rush .faq article { background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 20px 0; }
+body.theme-pharmacy-rush .disclaimer { background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 20px 0 0; margin: 0; color: var(--ink-2); }
+body.theme-pharmacy-rush .final { padding-bottom: 148px; }
+
+@media (max-width: 860px) {
+  body.theme-pharmacy-rush section { padding: 60px 0; }
+  body.theme-pharmacy-rush .hero { padding: 24px 0 0; }
+  body.theme-pharmacy-rush .hero-copy { padding: 0 0 20px; }
+  .head-row, .closeups, .night-grid, .spotlight-grid { grid-template-columns: 1fr; }
+  .closeups { gap: 36px; margin-top: 28px; }
+  .night-grid { gap: 40px; }
+  .night-art { height: 360px; max-width: 420px; width: 100%; margin: 0 auto -60px; }
+  .night-art .back { width: 46%; top: 0; }
+  .night-art .front { width: 50%; top: 30px; }
+  .spotlight-grid { gap: 28px; }
+  body.theme-pharmacy-rush .final { padding-bottom: 124px; }
+}
+@media (max-width: 480px) { .night .chaos { grid-template-columns: 1fr; gap: 20px; } }
