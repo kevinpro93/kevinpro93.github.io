@@ -417,3 +417,26 @@ body.theme-pharmacy-rush .final { padding-bottom: 148px; }
   body.theme-pharmacy-rush .final { padding-bottom: 124px; }
 }
 @media (max-width: 480px) { .night .chaos { grid-template-columns: 1fr; gap: 20px; } }
+
+/* Gameplay video in the hero phone */
+.phone video { display: block; width: 100%; height: auto; aspect-ratio: 640 / 1386; border-radius: 27px; background: #e6ebed; object-fit: cover; }
+.trailer { position: relative; z-index: 2; display: grid; grid-template-columns: 1fr 300px; gap: 28px; align-items: end; }
+body.theme-pharmacy-rush .hero-art { display: block; min-height: 0; }
+body.theme-pharmacy-rush .hero-art .phone.main { position: relative; left: auto; bottom: auto; width: 100%; margin: 0; order: 2; }
+.trailer-side { padding-bottom: 72px; text-align: right; }
+.trailer-controls { display: flex; flex-direction: column; gap: 8px; align-items: flex-end; }
+.trailer-controls[hidden] { display: none; }
+.trailer-controls button { min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px solid var(--ink); background: #fff; color: var(--ink); font: 800 .95rem/1 var(--round); cursor: pointer; }
+.trailer-controls button:hover { background: #e3ecf7; }
+.media-note { margin: 12px 0 0; font-size: .9rem; line-height: 1.4; font-weight: 600; color: var(--ink-2); text-wrap: balance; }
+@media (min-width: 861px) {
+  body.theme-pharmacy-rush .hero { padding: 36px 0 28px; }
+  body.theme-pharmacy-rush .hero-copy { padding: 0 0 72px; }
+}
+@media (max-width: 860px) {
+  body.theme-pharmacy-rush .hero-art { height: auto; margin: 12px 0 0; overflow: visible; }
+  .trailer { grid-template-columns: 1fr; gap: 14px; justify-items: center; padding-bottom: 80px; }
+  body.theme-pharmacy-rush .hero-art .phone.main { width: min(270px, 74vw); order: 0; }
+  .trailer-side { padding: 0; text-align: center; }
+  .trailer-controls { flex-direction: row; justify-content: center; }
+}

@@ -132,7 +132,15 @@
         "No account needed",
         "29.7 MB"
       ],
-      "ctaButton": "Start your shift"
+      "ctaButton": "Start your shift",
+      "mediaVersion": "1.2",
+      "video": {
+        "src": "/assets/pharmacy-rush/gameplay.mp4",
+        "poster": "/assets/pharmacy-rush/gameplay-poster.jpg",
+        "duration": "PT29S",
+        "uploadDate": "2026-12-24T00:00:00-05:00",
+        "description": "29 seconds of Pharmacy Rush version 1.2 gameplay: pick the bottle, count the tablets, stick the label, give a walk-in vaccine and keep up as the shift gets busier."
+      }
     }
   ]
 }

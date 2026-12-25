@@ -29,7 +29,8 @@
 <link rel="icon" href="/assets/pharmacy-rush/icon-64.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="/assets/pharmacy-rush/icon-192.png">
 <link rel="alternate" type="text/plain" title="Pharmacy Rush fact sheet" href="/pharmacy-rush/facts.md">
-<link rel="stylesheet" href="/style.css?v=20261224">
+<link rel="preload" as="image" href="/assets/pharmacy-rush/gameplay-poster.jpg" fetchpriority="high">
+<link rel="stylesheet" href="/style.css?v=20261224c">
 <!-- build:game-jsonld pharmacy-rush --><script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -85,6 +86,15 @@
         "@id": "https://kevinpro93.github.io/#developer"
       },
       "keywords": "pharmacy game, pharmacy simulator, time management game, arcade game for iPhone, pill counting game",
+      "trailer": {
+        "@type": "VideoObject",
+        "name": "Pharmacy Rush gameplay",
+        "description": "29 seconds of Pharmacy Rush version 1.2 gameplay: pick the bottle, count the tablets, stick the label, give a walk-in vaccine and keep up as the shift gets busier.",
+        "thumbnailUrl": "https://kevinpro93.github.io/assets/pharmacy-rush/gameplay-poster.jpg",
+        "contentUrl": "https://kevinpro93.github.io/assets/pharmacy-rush/gameplay.mp4",
+        "duration": "PT29S",
+        "uploadDate": "2026-12-24T00:00:00-05:00"
+      },
       "datePublished": "2026-12-18",
       "installUrl": "https://apps.apple.com/app/pharmacy-rush/id6842560988",
       "downloadUrl": "https://apps.apple.com/app/pharmacy-rush/id6842560988",
@@ -230,8 +240,18 @@
         <ul class="facts" aria-label="At a glance"><!-- build:chips pharmacy-rush --><li>Free</li><li>iPhone · iOS 17+</li><li>Game Center leaderboard</li><li>No account needed</li><li>29.7 MB</li><!-- /build --></ul>
       </div>
       <div class="hero-art">
-        <div class="phone side"><picture><source type="image/avif" srcset="/assets/pharmacy-rush/3-count-420.avif 420w, /assets/pharmacy-rush/3-count-840.avif 840w" sizes="(min-width: 861px) 250px, 190px"><img src="/assets/pharmacy-rush/3-count-420.jpg" srcset="/assets/pharmacy-rush/3-count-420.jpg 420w, /assets/pharmacy-rush/3-count-840.jpg 840w" sizes="(min-width: 861px) 250px, 190px" width="420" height="913" alt="Counting tablets: a spatula sweeps white tablets across a green tray."></picture></div>
-        <div class="phone main"><picture><source type="image/avif" srcset="/assets/pharmacy-rush/1-title-420.avif 420w, /assets/pharmacy-rush/1-title-840.avif 840w" sizes="(min-width: 861px) 300px, 230px"><img src="/assets/pharmacy-rush/1-title-420.jpg" srcset="/assets/pharmacy-rush/1-title-420.jpg 420w, /assets/pharmacy-rush/1-title-840.jpg 840w" sizes="(min-width: 861px) 300px, 230px" width="420" height="913" fetchpriority="high" alt="Pharmacy Rush title screen: a 3D Speedy Pharmacy storefront and parking lot, with Start shift and Options buttons."></picture></div>
+        <div class="trailer">
+          <div class="phone main">
+            <video id="gameplay" src="/assets/pharmacy-rush/gameplay.mp4" poster="/assets/pharmacy-rush/gameplay-poster.jpg" width="640" height="1386" preload="none" playsinline muted loop controls aria-label="Pharmacy Rush gameplay: picking a bottle, counting tablets, labelling a vial, giving a vaccine and answering the phone."></video>
+          </div>
+          <div class="trailer-side">
+          <div class="trailer-controls" hidden>
+            <button type="button" id="play-toggle">Pause</button>
+            <button type="button" id="sound-toggle">Turn sound on</button>
+          </div>
+          <!-- build:media-note pharmacy-rush --><p class="media-note">Shows version 1.2, coming in the next update.</p><!-- /build -->
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -249,7 +269,7 @@
           <p>Find the one bottle that matches the card. Read carefully: some names look an awful lot alike.</p>
         </li>
         <li>
-          <div class="crop crop-count"><picture><source type="image/avif" srcset="/assets/pharmacy-rush/3-count-420.avif 420w, /assets/pharmacy-rush/3-count-840.avif 840w" sizes="(min-width: 861px) 350px, 92vw"><img src="/assets/pharmacy-rush/3-count-420.jpg" srcset="/assets/pharmacy-rush/3-count-420.jpg 420w, /assets/pharmacy-rush/3-count-840.jpg 840w" sizes="(min-width: 861px) 350px, 92vw" width="420" height="913" loading="lazy" decoding="async" alt="White tablets scattered in a green counting tray, with a steel spatula."></picture></div>
+          <div class="crop crop-count"><picture><source type="image/avif" srcset="/assets/pharmacy-rush/v12-count-420.avif 420w, /assets/pharmacy-rush/v12-count-804.avif 804w" sizes="(min-width: 861px) 350px, 92vw"><img src="/assets/pharmacy-rush/v12-count-420.jpg" srcset="/assets/pharmacy-rush/v12-count-420.jpg 420w, /assets/pharmacy-rush/v12-count-804.jpg 804w" sizes="(min-width: 861px) 350px, 92vw" width="420" height="913" loading="lazy" decoding="async" alt="Tablets scattered in a green counting tray, with counted rows lined up in the trough."></picture></div>
           <h3>2. Count the tablets</h3>
           <p>Tablets tumble into the tray. Sweep the exact count into the trough with your spatula. Not one more.</p>
         </li>
@@ -275,7 +295,7 @@
         </ul>
       </div>
       <div class="night-art">
-        <div class="phone back"><picture><source type="image/avif" srcset="/assets/pharmacy-rush/6-nine-bottles-420.avif 420w, /assets/pharmacy-rush/6-nine-bottles-840.avif 840w" sizes="(min-width: 861px) 230px, 40vw"><img src="/assets/pharmacy-rush/6-nine-bottles-420.jpg" srcset="/assets/pharmacy-rush/6-nine-bottles-420.jpg 420w, /assets/pharmacy-rush/6-nine-bottles-840.jpg 840w" sizes="(min-width: 861px) 230px, 40vw" width="420" height="913" loading="lazy" decoding="async" alt="Nine look-alike bottles crowd three shelves."></picture></div>
+        <div class="phone back"><picture><source type="image/avif" srcset="/assets/pharmacy-rush/v12-nine-bottles-420.avif 420w, /assets/pharmacy-rush/v12-nine-bottles-804.avif 804w" sizes="(min-width: 861px) 230px, 46vw"><img src="/assets/pharmacy-rush/v12-nine-bottles-420.jpg" srcset="/assets/pharmacy-rush/v12-nine-bottles-420.jpg 420w, /assets/pharmacy-rush/v12-nine-bottles-804.jpg 804w" sizes="(min-width: 861px) 230px, 46vw" width="420" height="913" loading="lazy" decoding="async" alt="Nine look-alike bottles crowd three shelves."></picture></div>
         <div class="phone front"><picture><source type="image/avif" srcset="/assets/pharmacy-rush/7-phone-420.avif 420w, /assets/pharmacy-rush/7-phone-840.avif 840w" sizes="(min-width: 861px) 250px, 44vw"><img src="/assets/pharmacy-rush/7-phone-420.jpg" srcset="/assets/pharmacy-rush/7-phone-420.jpg 420w, /assets/pharmacy-rush/7-phone-840.jpg 840w" sizes="(min-width: 861px) 250px, 44vw" width="420" height="913" loading="lazy" decoding="async" alt="The desk phone rings in the middle of a prescription."></picture></div>
       </div>
     </div>
@@ -283,7 +303,10 @@
 
   <section id="vaccines" class="spotlight" aria-labelledby="vax-title">
     <div class="wrap spotlight-grid">
-      <div class="crop crop-vaccine"><picture><source type="image/avif" srcset="/assets/pharmacy-rush/8-vaccine-420.avif 420w, /assets/pharmacy-rush/8-vaccine-840.avif 840w" sizes="(min-width: 861px) 520px, 92vw"><img src="/assets/pharmacy-rush/8-vaccine-420.jpg" srcset="/assets/pharmacy-rush/8-vaccine-420.jpg 420w, /assets/pharmacy-rush/8-vaccine-840.jpg 840w" sizes="(min-width: 861px) 520px, 92vw" width="420" height="913" loading="lazy" decoding="async" alt="A walk-in vaccine: a patient&#39;s arm at the vaccine station with a tap circle on the shoulder."></picture></div>
+      <div>
+        <div class="crop crop-vaccine"><picture><source type="image/avif" srcset="/assets/pharmacy-rush/v12-vaccine-420.avif 420w, /assets/pharmacy-rush/v12-vaccine-804.avif 804w" sizes="(min-width: 861px) 520px, 92vw"><img src="/assets/pharmacy-rush/v12-vaccine-420.jpg" srcset="/assets/pharmacy-rush/v12-vaccine-420.jpg 420w, /assets/pharmacy-rush/v12-vaccine-804.jpg 804w" sizes="(min-width: 861px) 520px, 92vw" width="420" height="913" loading="lazy" decoding="async" alt="A walk-in vaccine: a syringe in a patient&#39;s shoulder, with a track to follow for the plunger."></picture></div>
+        <!-- build:media-note pharmacy-rush --><p class="media-note">Shows version 1.2, coming in the next update.</p><!-- /build -->
+      </div>
       <div>
         <p class="new-tag">New in version 1.1</p>
         <h2 id="vax-title">Walk-in vaccines</h2>
@@ -389,5 +412,33 @@
     <small>© 2026 Kevin Quang Bao Nguyen. Apple, the Apple logo, iPhone and Game Center are trademarks of Apple Inc. App Store is a service mark of Apple Inc.</small>
   </div>
 </footer><!-- /build -->
+<script>
+/* Gameplay video: plays muted while on screen. Without this script the browser's own controls stay. */
+(function () {
+  var v = document.getElementById('gameplay'), bar = document.querySelector('.trailer-controls');
+  var play = document.getElementById('play-toggle'), sound = document.getElementById('sound-toggle');
+  if (!v || !bar || !v.play || !('IntersectionObserver' in window)) return;
+  var calm = matchMedia('(prefers-reduced-motion: reduce)').matches || (navigator.connection && navigator.connection.saveData);
+  var wanted = !calm, visible = false;
+  function sync() {
+    play.textContent = v.paused ? 'Play video' : 'Pause';
+    sound.textContent = v.muted ? 'Turn sound on' : 'Mute';
+  }
+  function start() { var p = v.play(); if (p) p.catch(sync); }
+  v.controls = false; v.muted = true; bar.hidden = false;
+  play.onclick = function () { wanted = v.paused; if (wanted) start(); else v.pause(); };
+  sound.onclick = function () { v.muted = !v.muted; if (!v.muted && v.paused) { wanted = true; start(); } sync(); };
+  ['play', 'pause', 'volumechange'].forEach(function (e) { v.addEventListener(e, sync); });
+  function watch() {
+    new IntersectionObserver(function (es) {
+      visible = es[es.length - 1].isIntersecting;
+      if (visible && wanted) start(); else if (!visible) v.pause();
+    }, { threshold: 0.25 }).observe(v);
+  }
+  /* the page first, the video after */
+  if (document.readyState === 'complete') watch(); else addEventListener('load', watch);
+  sync();
+})();
+</script>
 </body>
 </html>
