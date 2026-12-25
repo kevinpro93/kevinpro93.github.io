@@ -508,7 +508,8 @@ def release(slug, app_id, force=False):
         "priceValue": "0" if price == 0 else str(price),
         "priceCurrency": res.get("currency"),
         "fileSize": f"{int(size) / 1e6:.1f} MB" if size else g.get("fileSize"),
-        "contentRating": res.get("trackContentRating") or res.get("contentAdvisoryRating"),
+        # the lookup still reports the old age bands (12+ where the store page shows 13+): keep a rating already set by hand
+        "contentRating": g.get("contentRating") or res.get("trackContentRating") or res.get("contentAdvisoryRating"),
         "operatingSystem": f"iOS {res['minimumOsVersion']} or later" if res.get("minimumOsVersion") else g["operatingSystem"],
     })
     with open(DATA, "w", encoding="utf-8") as f:
