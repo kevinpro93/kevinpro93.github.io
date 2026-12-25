@@ -40,8 +40,8 @@
       "description": "Dung Ball Island is a free 3D ball-rolling and object-collecting game for iPhone. You are a dung beetle pushing a ball: anything smaller than the ball sticks to it, so it grows from 15 cm, rolling up seeds and pebbles, to big enough to roll up lighthouses, pyramids, skyscrapers and the volcano. Every run builds a new island with a town, countryside, a desert, a snowy mountain and a beach.",
       "icon": "/assets/icon-512.png",
       "iconSmall": "/assets/img/icon-160",
-      "cardImage": "/assets/img/1-title",
-      "cardImageAlt": "Dung Ball Island title screen: a black dung beetle pushes a huge dung ball.",
+      "cardImage": "/assets/img/v12-giant",
+      "cardImageAlt": "A huge ball stuck with barns and houses rolls across the island towards a volcano.",
       "screenshots": [
         "/assets/img/1-title-840.jpg",
         "/assets/img/2-town-840.jpg",
@@ -99,7 +99,13 @@
           "before": "<div class=\"card\">\n  <p><strong>This page describes version 1.2, coming in the next update.</strong> Still on version 1.1? In Challenge Mode, Easy and Normal ask for 1 m and Hard for 1.5 m. High Score (three minutes, with the Game Center leaderboard) is where Speed Roll and Free Roll will be. Controls is a button on the title screen. A full-screen ad can appear after every third finished run.</p>\n</div>",
           "after": ""
         }
-      }
+      },
+      "wordmark": [
+        "Dung Ball",
+        "Island"
+      ],
+      "pitch": "Push your dung ball over anything smaller than it, and it sticks. Start with bottle caps. End with skyscrapers.",
+      "cardImageWide": 804
     },
     {
       "slug": "pharmacy-rush",
@@ -132,8 +138,8 @@
       "description": "Pharmacy Rush is a fast arcade game for iPhone, designed by a real pharmacist. Inspired by the everyday chaos of working behind a pharmacy counter, Pharmacy Rush turns the dispensing experience into a fast-paced arcade challenge. Each prescription has three steps: tap the bottle that exactly matches the card, sweep the right number of tablets into the trough, then line up and stick the label. Right answers add time, mistakes take it away, and the shift ends when the clock reaches zero. It is a work of fiction made for fun, not a training tool, and gives no medical advice.",
       "icon": "/assets/pharmacy-rush/icon-512.png",
       "iconSmall": "/assets/pharmacy-rush/icon-160",
-      "cardImage": "/assets/pharmacy-rush/2-shelf",
-      "cardImageAlt": "Pharmacy Rush: a prescription card for amlodipine 2.5 mg above three look-alike stock bottles.",
+      "cardImage": "/assets/pharmacy-rush/v12-count",
+      "cardImageAlt": "Counting tablets into a trough with a spatula while the shift clock runs.",
       "screenshots": [
         "/assets/pharmacy-rush/1-title-840.jpg",
         "/assets/pharmacy-rush/2-shelf-840.jpg",
@@ -170,7 +176,13 @@
         "duration": "PT29S",
         "uploadDate": "2026-12-24T00:00:00-05:00",
         "description": "29 seconds of Pharmacy Rush version 1.2 gameplay: pick the bottle, count the tablets, stick the label, give a walk-in vaccine and keep up as the shift gets busier."
-      }
+      },
+      "wordmark": [
+        "Pharmacy",
+        "Rush"
+      ],
+      "pitch": "Pick the right bottle, count the tablets, stick the label. The phone is ringing and the clock is running.",
+      "cardImageWide": 804
     }
   ]
 }
