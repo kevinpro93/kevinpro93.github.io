@@ -30,7 +30,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="text/plain" title="LLM-friendly summary" href="/llms.txt">
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v=1b3c275b">
 <!-- build:home-jsonld --><script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -92,58 +92,46 @@
 </header>
 
 <main id="main">
-  <section class="studio-hero" aria-labelledby="title">
-    <div class="wrap">
-      <p class="kicker">Independent developer</p>
+  <section class="studio" aria-labelledby="title">
+    <div class="wrap head-row">
       <h1 id="title">Indie games for iPhone</h1>
-      <p class="lede">Small, quick-to-learn arcade games by Kevin Quang Bao Nguyen. Roll a dung ball until it swallows a volcano, or race the clock behind a pharmacy counter.</p>
+      <p class="intro">Small, quick-to-learn arcade games by Kevin Quang Bao Nguyen. Roll a dung ball until it swallows a volcano, or race the clock behind a pharmacy counter.</p>
     </div>
   </section>
 
-  <section id="games" aria-labelledby="games-title">
-    <div class="wrap">
-      <h2 id="games-title">Games</h2>
-      <div class="game-cards">
-        <!-- build:game-cards --><article class="game-card theme-dung-ball-island">
-          <a class="shot" href="/dung-ball-island/" tabindex="-1" aria-hidden="true"><picture><source type="image/avif" srcset="/assets/img/1-title-420.avif 420w, /assets/img/1-title-840.avif 840w" sizes="(min-width: 861px) 200px, 40vw"><img src="/assets/img/1-title-420.jpg" srcset="/assets/img/1-title-420.jpg 420w, /assets/img/1-title-840.jpg 840w" sizes="(min-width: 861px) 200px, 40vw" width="420" height="913" alt="Dung Ball Island title screen: a black dung beetle pushes a huge dung ball."></picture></a>
-          <div class="body">
-            <div class="title-row"><picture><source type="image/avif" srcset="/assets/img/icon-160.avif"><img src="/assets/img/icon-160.jpg" width="56" height="56" loading="lazy" decoding="async" alt="Dung Ball Island app icon"></picture><h3><a href="/dung-ball-island/">Dung Ball Island</a></h3></div>
-            <span class="status-pill is-live"><span class="dot" aria-hidden="true"></span>Free on the App Store</span>
-            <p class="tag">Small Beetle. BIG Adventure.</p>
-            <p>A 3D ball-rolling game for iPhone: push your dung ball over anything smaller than it, grow from seeds and snails to cows, cars and the volcano, on a new island every run.</p>
-            <div class="actions"><a class="wood-btn" href="/dung-ball-island/">About Dung Ball Island</a><a class="badge-link" href="https://apps.apple.com/app/dung-ball-island/id6840506176?pt=129891833&amp;ct=web-home&amp;mt=8" data-cta="home"><img src="/assets/app-store-badge.svg" width="150" height="50" loading="lazy" alt="Download Dung Ball Island on the App Store"></a></div>
-            <p class="small"><a href="/support.html">Support</a> · <a href="/privacy.html">Privacy policy</a></p>
-          </div>
-        </article>
-        <article class="game-card theme-pharmacy-rush">
-          <a class="shot" href="/pharmacy-rush/" tabindex="-1" aria-hidden="true"><picture><source type="image/avif" srcset="/assets/pharmacy-rush/2-shelf-420.avif 420w, /assets/pharmacy-rush/2-shelf-840.avif 840w" sizes="(min-width: 861px) 200px, 40vw"><img src="/assets/pharmacy-rush/2-shelf-420.jpg" srcset="/assets/pharmacy-rush/2-shelf-420.jpg 420w, /assets/pharmacy-rush/2-shelf-840.jpg 840w" sizes="(min-width: 861px) 200px, 40vw" width="420" height="913" loading="lazy" decoding="async" alt="Pharmacy Rush: a prescription card for amlodipine 2.5 mg above three look-alike stock bottles."></picture></a>
-          <div class="body">
-            <div class="title-row"><picture><source type="image/avif" srcset="/assets/pharmacy-rush/icon-160.avif"><img src="/assets/pharmacy-rush/icon-160.jpg" width="56" height="56" loading="lazy" decoding="async" alt="Pharmacy Rush app icon"></picture><h3><a href="/pharmacy-rush/">Pharmacy Rush</a></h3></div>
-            <span class="status-pill is-live"><span class="dot" aria-hidden="true"></span>Free on the App Store</span>
-            <p class="tag">Fill fast. Fill right.</p>
-            <p>A fast arcade pharmacy game for iPhone: pick the right bottle, count the tablets, stick the label and keep the shift clock alive.</p>
-            <div class="actions"><a class="wood-btn" href="/pharmacy-rush/">About Pharmacy Rush</a><a class="badge-link" href="https://apps.apple.com/app/pharmacy-rush/id6842560988?pt=129891833&amp;ct=web-home&amp;mt=8" data-cta="home"><img src="/assets/app-store-badge.svg" width="150" height="50" loading="lazy" alt="Download Pharmacy Rush on the App Store"></a></div>
-            <p class="small"><a href="/pharmacy-rush/support.html">Support</a> · <a href="/pharmacy-rush/privacy.html">Privacy policy</a></p>
-          </div>
-        </article><!-- /build -->
-      </div>
-    </div>
+  <section id="games" class="posters" aria-label="Games">
+      <!-- build:game-cards --><article class="poster theme-dung-ball-island">
+        <div class="hero-ground" aria-hidden="true"></div>
+        <h2 class="wordmark"><a href="/dung-ball-island/"><span>Dung Ball</span> <span>Island</span></a></h2>
+        <p class="tagline">Small Beetle. BIG Adventure.</p>
+        <p class="pitch">Push your dung ball over anything smaller than it, and it sticks. Start with bottle caps. End with skyscrapers.</p>
+        <div class="cta-row"><a class="badge-link" href="https://apps.apple.com/app/dung-ball-island/id6840506176?pt=129891833&amp;ct=web-home&amp;mt=8" data-cta="home"><img src="/assets/app-store-badge.svg" width="168" height="56" alt="Download Dung Ball Island on the App Store"></a><a class="wood-btn" href="/dung-ball-island/">See the game<span class="visually-hidden">: Dung Ball Island</span></a></div>
+        <p class="media-note">Shows version 1.2, coming in the next update.</p>
+        <a class="phone" href="/dung-ball-island/" tabindex="-1" aria-hidden="true"><picture><source type="image/avif" srcset="/assets/img/v12-giant-420.avif 420w, /assets/img/v12-giant-804.avif 804w" sizes="(min-width: 861px) 270px, 230px"><img src="/assets/img/v12-giant-420.jpg" srcset="/assets/img/v12-giant-420.jpg 420w, /assets/img/v12-giant-804.jpg 804w" sizes="(min-width: 861px) 270px, 230px" width="420" height="913" alt="A huge ball stuck with barns and houses rolls across the island towards a volcano."></picture></a>
+      </article>
+      <article class="poster theme-pharmacy-rush">
+        <div class="hero-ground" aria-hidden="true"></div>
+        <h2 class="wordmark"><a href="/pharmacy-rush/"><span>Pharmacy</span> <span>Rush</span></a></h2>
+        <p class="tagline">Fill fast. Fill right.</p>
+        <p class="pitch">Pick the right bottle, count the tablets, stick the label. The phone is ringing and the clock is running.</p>
+        <div class="cta-row"><a class="badge-link" href="https://apps.apple.com/app/pharmacy-rush/id6842560988?pt=129891833&amp;ct=web-home&amp;mt=8" data-cta="home"><img src="/assets/app-store-badge.svg" width="168" height="56" alt="Download Pharmacy Rush on the App Store"></a><a class="wood-btn" href="/pharmacy-rush/">See the game<span class="visually-hidden">: Pharmacy Rush</span></a></div>
+        <p class="media-note">Shows version 1.2, coming in the next update.</p>
+        <a class="phone" href="/pharmacy-rush/" tabindex="-1" aria-hidden="true"><picture><source type="image/avif" srcset="/assets/pharmacy-rush/v12-count-420.avif 420w, /assets/pharmacy-rush/v12-count-804.avif 804w" sizes="(min-width: 861px) 270px, 230px"><img src="/assets/pharmacy-rush/v12-count-420.jpg" srcset="/assets/pharmacy-rush/v12-count-420.jpg 420w, /assets/pharmacy-rush/v12-count-804.jpg 804w" sizes="(min-width: 861px) 270px, 230px" width="420" height="913" loading="lazy" decoding="async" alt="Counting tablets into a trough with a spatula while the shift clock runs."></picture></a>
+      </article><!-- /build -->
   </section>
 
-  <section id="about" class="alt" aria-labelledby="about-title">
-    <div class="wrap split">
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap about-grid">
       <div>
-        <p class="kicker">About</p>
         <h2 id="about-title">One developer, small games</h2>
-        <p>Kevin Quang Bao Nguyen designs, builds and supports every game on this site. Each one is made for iPhone, plays in short sessions, and needs no account or sign-up.</p>
-        <p>Questions, bug reports and ideas are welcome at <a href="mailto:dbisupport@icloud.com">dbisupport@icloud.com</a>.</p>
+        <p class="intro">Kevin Quang Bao Nguyen is a pharmacist turned indie game developer who designs, builds and supports every game on this site. Each one is made for iPhone, plays in short sessions, and needs no account.</p>
+        <p class="intro">Questions, bug reports and ideas are welcome at <a href="mailto:dbisupport@icloud.com">dbisupport@icloud.com</a>.</p>
       </div>
-      <div id="help" class="wood">
-        <h3>Support and privacy</h3>
-        <p>Every game has its own help page and privacy policy:</p>
-        <ul class="help-list">
-          <!-- build:help-list --><li><strong>Dung Ball Island</strong>: <a href="/support.html">Support</a> · <a href="/privacy.html">Privacy policy</a></li>
-          <li><strong>Pharmacy Rush</strong>: <a href="/pharmacy-rush/support.html">Support</a> · <a href="/pharmacy-rush/privacy.html">Privacy policy</a></li><!-- /build -->
+      <div id="help">
+        <h2 class="h-small">Need a hand?</h2>
+        <ul class="help-rows">
+          <!-- build:help-list --><li><picture><source type="image/avif" srcset="/assets/img/icon-160.avif"><img src="/assets/img/icon-160.jpg" width="48" height="48" loading="lazy" decoding="async" alt="Dung Ball Island app icon"></picture><strong>Dung Ball Island</strong><span><a href="/support.html">Support</a> · <a href="/privacy.html">Privacy policy</a></span></li>
+          <li><picture><source type="image/avif" srcset="/assets/pharmacy-rush/icon-160.avif"><img src="/assets/pharmacy-rush/icon-160.jpg" width="48" height="48" loading="lazy" decoding="async" alt="Pharmacy Rush app icon"></picture><strong>Pharmacy Rush</strong><span><a href="/pharmacy-rush/support.html">Support</a> · <a href="/pharmacy-rush/privacy.html">Privacy policy</a></span></li><!-- /build -->
         </ul>
       </div>
     </div>

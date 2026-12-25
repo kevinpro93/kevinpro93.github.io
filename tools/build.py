@@ -19,17 +19,21 @@ Regions
   banner SLUG                     Smart App Banner meta tag (empty until the game is released)
   cta SLUG KIND CT [lazy]         download control; KIND = header | badge | button | link | support-card
                                   CT = App Store campaign token for App Analytics (e.g. web-hero)
-  media-note SLUG                 "shows version X, coming in the next update"; empty once that version is released
+  media-note SLUG [page]          "shows version X, coming in the next update"; empty once that version is released
+  copy SLUG KEY                   text that depends on the version: games.json's copy.KEY "before" until the App Store
+                                  has mediaVersion, "after" once it does
   chips SLUG                      "at a glance" chips; once released, the first one shows the price
   status-line SLUG                one sentence saying where to get the game, or that it's coming soon
   faq-availability SLUG           the FAQ entry about downloading / release
   faq-jsonld SLUG                 FAQPage structured data, generated from the page's visible FAQ
   game-jsonld SLUG                VideoGame + breadcrumb structured data for a game page
   home-jsonld                     WebSite + Person + list of games for the home page
-  game-cards                      the home page's game grid
+  game-cards                      the home page's posters, one per game
+  toc                             contents list made from the page's <h2 id="...">
   help-list                       support and privacy links for every game
   footer                          the site-wide footer
 """
+import hashlib
 import html
 import json
 import os
@@ -93,11 +97,11 @@ class Site:
         return g["status"] == "available"
 
     # ---------- small renderers ----------
-    def picture(self, base, alt, sizes, lazy=True, w=420, h=913, cls=""):
+    def picture(self, base, alt, sizes, lazy=True, w=420, h=913, cls="", wide=840):
         lz = ' loading="lazy" decoding="async"' if lazy else ""
         c = f' class="{cls}"' if cls else ""
-        return (f'<picture><source type="image/avif" srcset="{base}-420.avif 420w, {base}-840.avif 840w" sizes="{sizes}">'
-                f'<img{c} src="{base}-420.jpg" srcset="{base}-420.jpg 420w, {base}-840.jpg 840w" sizes="{sizes}" '
+        return (f'<picture><source type="image/avif" srcset="{base}-420.avif 420w, {base}-{wide}.avif {wide}w" sizes="{sizes}">'
+                f'<img{c} src="{base}-420.jpg" srcset="{base}-420.jpg 420w, {base}-{wide}.jpg {wide}w" sizes="{sizes}" '
                 f'width="{w}" height="{h}"{lz} alt="{esc(alt)}"></picture>')
 
     def icon(self, g, size=64, lazy=True):
@@ -149,13 +153,25 @@ class Site:
                         f'the download link will appear on the <a href="{g["path"]}">{name} page</a> when it launches.</p>\n</div>')
         sys.exit(f"unknown cta kind: {kind}")
 
-    def r_media_note(self, slug):
+    @staticmethod
+    def ahead(g):
+        """True while the site already shows a version the App Store doesn't have yet."""
+        num = lambda v: [int(x) for x in re.findall(r"\d+", v or "0")]
+        return num(g.get("mediaVersion")) > num(g["version"])
+
+    def r_copy(self, slug, key):
+        g = self.game(slug)
+        if key not in g.get("copy", {}):
+            sys.exit(f"{slug}: no copy.{key} in games.json")
+        return g["copy"][key]["before" if self.ahead(g) else "after"]
+
+    def r_media_note(self, slug, scope="one"):
         """The video and some pictures can be ahead of the App Store: say so until games.json's version catches up."""
         g = self.game(slug)
-        num = lambda v: [int(x) for x in re.findall(r"\d+", v or "0")]
-        if num(g.get("mediaVersion")) <= num(g["version"]):
+        if not self.ahead(g):
             return ""
-        return f'<p class="media-note">Shows version {esc(g["mediaVersion"])}, coming in the next update.</p>'
+        lead = "The video and pictures on this page show" if scope == "page" else "Shows"
+        return f'<p class="media-note">{lead} version {esc(g["mediaVersion"])}, coming in the next update.</p>'
 
     def r_chips(self, slug):
         g = self.game(slug)
@@ -252,33 +268,39 @@ class Site:
         return self.ld({"@context": "https://schema.org", "@graph": [website, self.person(), items]})
 
     def r_game_cards(self):
+        """The home page's posters: one per game, in the game's own colours."""
         out = []
         for i, g in enumerate(self.games):
             name = esc(g["name"])
             if self.live(g):
-                status = f'<span class="status-pill is-live"><span class="dot" aria-hidden="true"></span>{esc(g["price"])} on the App Store</span>'
                 action = (f'<a class="badge-link" href="{self.store_link(g, "web-home")}" data-cta="home">'
-                          f'<img src="/assets/app-store-badge.svg" width="150" height="50" loading="lazy" alt="Download {name} on the App Store"></a>')
+                          f'<img src="/assets/app-store-badge.svg" width="168" height="56" alt="Download {name} on the App Store"></a>')
             else:
-                status = self.soon_pill(g)
-                action = ""
-            out.append(f'''<article class="game-card theme-{esc(g["slug"])}">
-          <a class="shot" href="{g["path"]}" tabindex="-1" aria-hidden="true">{self.picture(g["cardImage"], g["cardImageAlt"], "(min-width: 861px) 200px, 40vw", lazy=i > 0)}</a>
-          <div class="body">
-            <div class="title-row">{self.icon(g, 56)}<h3><a href="{g["path"]}">{name}</a></h3></div>
-            {status}
-            <p class="tag">{esc(g["tagline"])}</p>
-            <p>{esc(g["summary"])}</p>
-            <div class="actions"><a class="wood-btn" href="{g["path"]}">About {name}</a>{action}</div>
-            <p class="small"><a href="{g["support"]}">Support</a> · <a href="{g["privacy"]}">Privacy policy</a></p>
-          </div>
-        </article>''')
-        return "\n        ".join(out)
+                action = self.soon_pill(g)
+            mark = " ".join(f"<span>{esc(w)}</span>" for w in g["wordmark"])
+            pic = self.picture(g["cardImage"], g["cardImageAlt"], "(min-width: 861px) 270px, 230px", lazy=i > 0, wide=g.get("cardImageWide", 840))
+            out.append(f'''<article class="poster theme-{esc(g["slug"])}">
+        <div class="hero-ground" aria-hidden="true"></div>
+        <h2 class="wordmark"><a href="{g["path"]}">{mark}</a></h2>
+        <p class="tagline">{esc(g["tagline"])}</p>
+        <p class="pitch">{esc(g["pitch"])}</p>
+        <div class="cta-row">{action}<a class="wood-btn" href="{g["path"]}">See the game<span class="visually-hidden">: {name}</span></a></div>
+        {self.r_media_note(g["slug"])}
+        <a class="phone" href="{g["path"]}" tabindex="-1" aria-hidden="true">{pic}</a>
+      </article>''')
+        return "\n      ".join(out)
 
     def r_help_list(self):
-        rows = [f'<li><strong>{esc(g["name"])}</strong>: <a href="{g["support"]}">Support</a> · <a href="{g["privacy"]}">Privacy policy</a></li>'
+        rows = [f'<li>{self.icon(g, 48)}<strong>{esc(g["name"])}</strong><span><a href="{g["support"]}">Support</a> · <a href="{g["privacy"]}">Privacy policy</a></span></li>'
                 for g in self.games]
         return "\n          ".join(rows)
+
+    @staticmethod
+    def toc(doc):
+        """Contents list for a long page: every <h2 id="..."> in it."""
+        rows = re.findall(r'<h2 id="([\w-]+)">(.*?)</h2>', doc, re.S)
+        return ('<nav class="toc" aria-label="On this page"><p>On this page</p><ul>'
+                + "".join(f'<li><a href="#{i}">{t}</a></li>' for i, t in rows) + "</ul></nav>")
 
     def r_footer(self):
         games = []
@@ -347,9 +369,12 @@ class Site:
     def process(self, doc):
         def sub(m, defer):
             name, args = m.group(1), m.group(2).split()
-            if (name == "faq-jsonld") != defer:
+            if (name in ("faq-jsonld", "toc")) != defer:
                 return m.group(0)
-            body = self.r_faq_jsonld(args[0], doc_now[0]) if defer else self.render(name, args, None)
+            if name == "toc":
+                body = self.toc(doc_now[0])
+            else:
+                body = self.r_faq_jsonld(args[0], doc_now[0]) if defer else self.render(name, args, None)
             return f"<!-- build:{name}{m.group(2)} -->{body}<!-- /build -->"
         doc_now = [doc]
         doc_now[0] = REGION.sub(lambda m: sub(m, False), doc_now[0])   # everything except FAQ data
@@ -441,6 +466,11 @@ def html_files():
                 yield os.path.join(dp, f)
 
 
+def stamp(rel):
+    with open(os.path.join(ROOT, rel), "rb") as f:
+        return hashlib.sha256(f.read()).hexdigest()[:8]
+
+
 def build():
     site = Site(load())
     changed = []
@@ -449,7 +479,7 @@ def build():
             doc = f.read()
         if "<!-- build:" not in doc:
             continue
-        new = site.process(doc)
+        new = re.sub(r'"/(style\.css|assets/gameplay\.js)(?:\?v=\w+)?"', lambda m: f'"/{m[1]}?v={stamp(m[1])}"', site.process(doc))
         if new != doc:
             with open(p, "w", encoding="utf-8") as f:
                 f.write(new)

@@ -27,9 +27,16 @@ Run `python3 tools/build.py` after editing `data/games.json` or any page. It onl
 `<!-- build:… -->` and `<!-- /build -->`; everything else is hand-written. `python3 tools/build.py check` also
 confirms every released game's App Store ID is still live.
 
+## Showing a version before it is released
+
+Set `"mediaVersion"` in `data/games.json` to the version the pictures and video show. While it is higher than the game's
+`"version"`, the site says so ("coming in the next update"), and every `"copy"` entry shows its `"before"` text. When the
+release command brings `"version"` level, the notes disappear and the `"after"` texts take over. Nothing else to edit.
+
 ## Adding a future game
 
 1. Add an entry to `data/games.json` with `"status": "coming-soon"` (copy the Pharmacy Rush entry as a template).
+   Its home page poster uses `"wordmark"` (one entry per line), `"tagline"`, `"pitch"`, `"cardImage"` and `"cardImageWide"` (the larger picture's width).
 2. Put its images in `assets/<slug>/` (screenshots as `NAME-420`/`NAME-840` in `.avif` and `.jpg`, plus `icon-160`, `icon-512.png`, `icon-64.png`).
 3. Create `<slug>/index.html` (copy `pharmacy-rush/index.html`), `<slug>/support.html`, `<slug>/privacy.html` and `<slug>/facts.md`.
 4. Add a `.theme-<slug>` colour block to `style.css`.
