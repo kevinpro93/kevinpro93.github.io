@@ -19,7 +19,9 @@ Regions
   banner SLUG                     Smart App Banner meta tag (empty until the game is released)
   cta SLUG KIND CT [lazy]         download control; KIND = header | badge | button | link | support-card
                                   CT = App Store campaign token for App Analytics (e.g. web-hero)
-  media-note SLUG                 "shows version X, coming in the next update"; empty once that version is released
+  media-note SLUG [page]          "shows version X, coming in the next update"; empty once that version is released
+  copy SLUG KEY                   text that depends on the version: games.json's copy.KEY "before" until the App Store
+                                  has mediaVersion, "after" once it does
   chips SLUG                      "at a glance" chips; once released, the first one shows the price
   status-line SLUG                one sentence saying where to get the game, or that it's coming soon
   faq-availability SLUG           the FAQ entry about downloading / release
@@ -149,13 +151,25 @@ class Site:
                         f'the download link will appear on the <a href="{g["path"]}">{name} page</a> when it launches.</p>\n</div>')
         sys.exit(f"unknown cta kind: {kind}")
 
-    def r_media_note(self, slug):
+    @staticmethod
+    def ahead(g):
+        """True while the site already shows a version the App Store doesn't have yet."""
+        num = lambda v: [int(x) for x in re.findall(r"\d+", v or "0")]
+        return num(g.get("mediaVersion")) > num(g["version"])
+
+    def r_copy(self, slug, key):
+        g = self.game(slug)
+        if key not in g.get("copy", {}):
+            sys.exit(f"{slug}: no copy.{key} in games.json")
+        return g["copy"][key]["before" if self.ahead(g) else "after"]
+
+    def r_media_note(self, slug, scope="one"):
         """The video and some pictures can be ahead of the App Store: say so until games.json's version catches up."""
         g = self.game(slug)
-        num = lambda v: [int(x) for x in re.findall(r"\d+", v or "0")]
-        if num(g.get("mediaVersion")) <= num(g["version"]):
+        if not self.ahead(g):
             return ""
-        return f'<p class="media-note">Shows version {esc(g["mediaVersion"])}, coming in the next update.</p>'
+        lead = "The video and pictures on this page show" if scope == "page" else "Shows"
+        return f'<p class="media-note">{lead} version {esc(g["mediaVersion"])}, coming in the next update.</p>'
 
     def r_chips(self, slug):
         g = self.game(slug)

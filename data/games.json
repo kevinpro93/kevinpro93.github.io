@@ -69,7 +69,37 @@
         "No account needed",
         "15.2 MB"
       ],
-      "ctaButton": "Start rolling, free"
+      "ctaButton": "Start rolling, free",
+      "mediaVersion": "1.2",
+      "video": {
+        "src": "/assets/img/gameplay.mp4",
+        "poster": "/assets/img/gameplay-poster.jpg",
+        "duration": "PT28S",
+        "uploadDate": "2026-12-24T00:00:00-05:00",
+        "description": "28 seconds of Dung Ball Island version 1.2 gameplay: a beetle rolls a ball through a town, fields, a beach, snow and desert, growing from 15 centimetres to 40 metres across."
+      },
+      "copy": {
+        "new-tag": {
+          "before": "Coming in version 1.2",
+          "after": "New in version 1.2"
+        },
+        "faq-modes": {
+          "before": "Version 1.1 has two. <strong>Challenge Mode</strong>: reach a goal size before the clock runs out, on Easy, Normal or Hard. <strong>High Score</strong>: three minutes to grow as big as you can, with a Game Center leaderboard. Version 1.2, the next update, has three. <strong>Speed Roll</strong>: reach the day's goal size as fast as you can, on an island that's the same for everyone. <strong>Challenge Mode</strong>: reach a goal size in one minute, on Easy, Normal or Hard. <strong>Free Roll</strong>: three minutes to grow as big as you can.",
+          "after": "Three. <strong>Speed Roll</strong>: reach the day's goal size as fast as you can, on an island that's the same for everyone. <strong>Challenge Mode</strong>: reach a goal size in one minute, on Easy, Normal or Hard. <strong>Free Roll</strong>: three minutes to grow as big as you can."
+        },
+        "faq-leaderboard": {
+          "before": "Yes. High Score mode has a Game Center leaderboard, so you can compare your biggest ball with other players. From version 1.2, the next update, the leaderboard is for Speed Roll instead: the fastest time on the day's island.",
+          "after": "Yes. Speed Roll has a daily Game Center leaderboard: everyone gets the same island and the same goal, and the fastest time wins. It starts afresh every day."
+        },
+        "faq-ads": {
+          "before": "Yes. The game is free and shows ads from Google AdMob. A full-screen ad can appear after every third finished run, when you leave the results card, and you can choose to watch an ad to keep a run going. There are no ads during play. Your ad and tracking choices are explained in the <a href=\"/privacy.html\">privacy policy</a>.",
+          "after": "Yes. The game is free and shows ads from Google AdMob. A full-screen ad can appear after every few games, when you leave a run, and you can choose to watch an ad to keep a run going. There are no ads during play. Your ad and tracking choices are explained in the <a href=\"/privacy.html\">privacy policy</a>."
+        },
+        "support-note": {
+          "before": "<div class=\"card\">\n  <p><strong>This page describes version 1.2, coming in the next update.</strong> Still on version 1.1? In Challenge Mode, Easy and Normal ask for 1 m and Hard for 1.5 m. High Score (three minutes, with the Game Center leaderboard) is where Speed Roll and Free Roll will be. Controls is a button on the title screen. A full-screen ad can appear after every third finished run.</p>\n</div>",
+          "after": ""
+        }
+      }
     },
     {
       "slug": "pharmacy-rush",

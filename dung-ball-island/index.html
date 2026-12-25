@@ -32,7 +32,8 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="text/plain" title="LLM-friendly summary" href="/llms.txt">
-<link rel="stylesheet" href="/style.css">
+<link rel="preload" as="image" href="/assets/img/gameplay-poster.jpg" fetchpriority="high">
+<link rel="stylesheet" href="/style.css?v=20261224d">
 
 <!-- build:game-jsonld dung-ball-island --><script type="application/ld+json">
 {
@@ -89,6 +90,15 @@
         "@id": "https://kevinpro93.github.io/#developer"
       },
       "keywords": "dung beetle game, ball rolling game, object collecting game, 3D rolling game, casual arcade game, free iPhone game",
+      "trailer": {
+        "@type": "VideoObject",
+        "name": "Dung Ball Island gameplay",
+        "description": "28 seconds of Dung Ball Island version 1.2 gameplay: a beetle rolls a ball through a town, fields, a beach, snow and desert, growing from 15 centimetres to 40 metres across.",
+        "thumbnailUrl": "https://kevinpro93.github.io/assets/img/gameplay-poster.jpg",
+        "contentUrl": "https://kevinpro93.github.io/assets/img/gameplay.mp4",
+        "duration": "PT28S",
+        "uploadDate": "2026-12-24T00:00:00-05:00"
+      },
       "datePublished": "2026-12-16",
       "installUrl": "https://apps.apple.com/app/dung-ball-island/id6840506176",
       "downloadUrl": "https://apps.apple.com/app/dung-ball-island/id6840506176",
@@ -162,7 +172,7 @@
       "name": "What are the game modes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Two. Challenge Mode: reach a goal size before the clock runs out, on Easy, Normal or Hard. High Score: three minutes to grow as big as you can, with a Game Center leaderboard."
+        "text": "Version 1.1 has two. Challenge Mode: reach a goal size before the clock runs out, on Easy, Normal or Hard. High Score: three minutes to grow as big as you can, with a Game Center leaderboard. Version 1.2, the next update, has three. Speed Roll: reach the day's goal size as fast as you can, on an island that's the same for everyone. Challenge Mode: reach a goal size in one minute, on Easy, Normal or Hard. Free Roll: three minutes to grow as big as you can."
       }
     },
     {
@@ -170,7 +180,7 @@
       "name": "Can you compete on leaderboards?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. High Score mode has a Game Center leaderboard, so you can compare your biggest ball with other players."
+        "text": "Yes. High Score mode has a Game Center leaderboard, so you can compare your biggest ball with other players. From version 1.2, the next update, the leaderboard is for Speed Roll instead: the fastest time on the day's island."
       }
     },
     {
@@ -217,7 +227,7 @@
 }
 </script><!-- /build -->
 </head>
-<body class="theme-dung-ball-island">
+<body class="theme-dung-ball-island page-game">
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-head">
@@ -230,9 +240,9 @@
       <ul>
         <li><a href="/">All games</a></li>
         <li><a href="#how-to-play">How to play</a></li>
-        <li><a href="#screenshots">Screenshots</a></li>
-        <li><a href="#modes">Modes</a></li>
         <li><a href="#island">The island</a></li>
+        <li><a href="#modes">Modes</a></li>
+        <li><a href="#collection">Collection</a></li>
         <li><a href="#faq">FAQ</a></li>
         <li><a href="/support.html">Support</a></li>
       </ul>
@@ -250,7 +260,7 @@
       <div class="hero-copy">
         <h1 id="title" class="wordmark"><span>Dung Ball</span> <span>Island</span></h1>
         <p class="tagline">Small Beetle. <strong>BIG Adventure.</strong></p>
-        <p class="lede">A free 3D ball-rolling game for iPhone. Push your dung ball over anything smaller than it and it sticks. Start with seeds and pebbles, grow through snails, sneakers and cows, and finish by rolling up skyscrapers, pyramids and the volcano.</p>
+        <p class="lede">A free 3D ball-rolling game for iPhone. Push your dung ball over anything smaller than it and it sticks. The bigger the ball, the bigger the things you can roll up.</p>
         <div class="cta-row">
           <!-- build:cta dung-ball-island badge web-hero --><a class="badge-link" href="https://apps.apple.com/app/dung-ball-island/id6840506176?pt=129891833&amp;ct=web-hero&amp;mt=8" data-cta="hero">
           <img src="/assets/app-store-badge.svg" width="168" height="56" alt="Download Dung Ball Island on the App Store">
@@ -260,17 +270,17 @@
         <ul class="facts" aria-label="At a glance"><!-- build:chips dung-ball-island --><li>Free</li><li>iPhone · iOS 17+</li><li>Game Center leaderboard</li><li>No account needed</li><li>15.2 MB</li><!-- /build --></ul>
       </div>
       <div class="hero-art">
-        <div class="phone side">
-          <picture>
-            <source type="image/avif" srcset="/assets/img/2-town-420.avif 420w, /assets/img/2-town-840.avif 840w" sizes="(min-width: 861px) 220px, 190px">
-            <img src="/assets/img/2-town-420.jpg" srcset="/assets/img/2-town-420.jpg 420w, /assets/img/2-town-840.jpg 840w" sizes="(min-width: 861px) 220px, 190px" width="420" height="913" alt="Gameplay: a 2-metre dung ball rolling along a town pavement past a phone booth and a park bench.">
-          </picture>
-        </div>
-        <div class="phone main">
-          <picture>
-            <source type="image/avif" srcset="/assets/img/1-title-420.avif 420w, /assets/img/1-title-840.avif 840w" sizes="(min-width: 861px) 270px, 230px">
-            <img src="/assets/img/1-title-420.jpg" srcset="/assets/img/1-title-420.jpg 420w, /assets/img/1-title-840.jpg 840w" sizes="(min-width: 861px) 270px, 230px" width="420" height="913" fetchpriority="high" alt="Dung Ball Island title screen: a black dung beetle pushes a huge dung ball, with Challenge Mode, High Score and Controls buttons.">
-          </picture>
+        <div class="trailer">
+          <div class="phone main">
+            <video id="gameplay" src="/assets/img/gameplay.mp4" poster="/assets/img/gameplay-poster.jpg" width="640" height="1386" preload="none" playsinline muted loop controls aria-label="Dung Ball Island gameplay: a beetle rolls its ball through streets, fields, beach, snow and desert, and grows from 15 centimetres to 40 metres."></video>
+          </div>
+          <div class="trailer-side">
+            <div class="trailer-controls" hidden>
+              <button type="button" id="play-toggle">Pause</button>
+              <button type="button" id="sound-toggle">Turn sound on</button>
+            </div>
+            <!-- build:media-note dung-ball-island page --><p class="media-note">The video and pictures on this page show version 1.2, coming in the next update.</p><!-- /build -->
+          </div>
         </div>
       </div>
     </div>
@@ -278,158 +288,122 @@
 
   <section id="how-to-play" aria-labelledby="how-title">
     <div class="wrap">
-      <p class="kicker">How to play</p>
-      <h2 id="how-title">Roll it. Stick it. Grow.</h2>
-      <p class="intro">You're a dung beetle with a ball to push. Roll over anything smaller than your ball and it sticks. The bigger it gets, the bigger the things you can roll up.</p>
-      <ol class="ladder" aria-label="How your ball grows">
-        <li><b>Seeds &amp; clover</b><span>Everyone starts small.</span></li>
-        <li><b>Snails &amp; sneakers</b><span>Now you're rolling.</span></li>
-        <li><b>Cows &amp; cars</b><span>They wander. They drive. They stick.</span></li>
-        <li><b>Barns &amp; buses</b><span>Whole buildings, gone.</span></li>
-        <li><b>Skyscrapers &amp; the volcano</b><span>Nothing on the island is safe.</span></li>
+      <div class="head-row">
+        <h2 id="how-title">Roll it. Stick it. Grow.</h2>
+        <p class="intro">You're a dung beetle with a ball to push. Roll over anything smaller than your ball and it sticks. Bigger things? Come back when you've grown.</p>
+      </div>
+      <ol class="growth" id="screenshots" aria-label="How your ball grows">
+        <li>
+          <div class="crop"><picture><source type="image/avif" srcset="/assets/img/v12-tiny-420.avif 420w, /assets/img/v12-tiny-804.avif 804w" sizes="(min-width: 861px) 170px, 92vw"><img src="/assets/img/v12-tiny-420.jpg" srcset="/assets/img/v12-tiny-420.jpg 420w, /assets/img/v12-tiny-804.jpg 804w" sizes="(min-width: 861px) 170px, 92vw" width="420" height="913" loading="lazy" decoding="async" alt="The beetle pushes a small ball covered in marbles and pebbles past a sneaker."></picture></div>
+          <div><b>20 cm</b><span>Everyone starts small.</span></div>
+        </li>
+        <li>
+          <div class="crop"><picture><source type="image/avif" srcset="/assets/img/v12-yak-420.avif 420w, /assets/img/v12-yak-804.avif 804w" sizes="(min-width: 861px) 215px, 92vw"><img src="/assets/img/v12-yak-420.jpg" srcset="/assets/img/v12-yak-420.jpg 420w, /assets/img/v12-yak-804.jpg 804w" sizes="(min-width: 861px) 215px, 92vw" width="420" height="913" loading="lazy" decoding="async" alt="A yak stuck upside down on the ball in the snow, under a First yak banner."></picture></div>
+          <div><b>2.8 m</b><span>Yaks wander. Yaks stick.</span></div>
+        </li>
+        <li>
+          <div class="crop"><picture><source type="image/avif" srcset="/assets/img/v12-building-420.avif 420w, /assets/img/v12-building-804.avif 804w" sizes="(min-width: 861px) 290px, 92vw"><img src="/assets/img/v12-building-420.jpg" srcset="/assets/img/v12-building-420.jpg 420w, /assets/img/v12-building-804.jpg 804w" sizes="(min-width: 861px) 290px, 92vw" width="420" height="913" loading="lazy" decoding="async" alt="A First building banner as a huge ball rolls up houses in a park beside a road."></picture></div>
+          <div><b>37 m</b><span>Whole buildings, gone.</span></div>
+        </li>
+        <li>
+          <div class="crop"><picture><source type="image/avif" srcset="/assets/img/v12-giant-420.avif 420w, /assets/img/v12-giant-804.avif 804w" sizes="(min-width: 861px) 360px, 92vw"><img src="/assets/img/v12-giant-420.jpg" srcset="/assets/img/v12-giant-420.jpg 420w, /assets/img/v12-giant-804.jpg 804w" sizes="(min-width: 861px) 360px, 92vw" width="420" height="913" loading="lazy" decoding="async" alt="A ball stuck with barns, houses and trees rolls towards a ferris wheel and a volcano."></picture></div>
+          <div><b>44 m</b><span>Nothing on the island is safe.</span></div>
+        </li>
       </ol>
-
-      <div class="controls-grid">
-        <div>
-          <h3>One finger. Easy to learn.</h3>
-          <ul class="gestures">
+      <ul class="gestures gestures-row" aria-label="Controls">
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M6 10l6-6 6 6"/></svg><div><b>Drag to steer</b><span>Roll wherever you like.</span></div></li>
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M10 5h9v9"/></svg><div><b>Flick to dash</b><span>A burst of speed when the clock is tight.</span></div></li>
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4"/></svg><div><b>Double tap to turn around</b><span>Your beetle hops over the ball.</span></div></li>
           </ul>
-          <p class="small-note">There are a couple more tricks to discover. The full controls are on the <a href="/support.html">support page</a>.</p>
-        </div>
-        <div class="wood">
-          <h3>Every island is new</h3>
-          <p>Each run builds a fresh island to explore: a busy town, rolling countryside, a desert, a snowy mountain and a sunny beach, each with its own music.</p>
-        </div>
-      </div>
+      <p class="small-note">One finger does it all. There are a couple more tricks to discover, and the full controls are on the <a href="/support.html">support page</a>.</p>
     </div>
   </section>
 
-  <section id="screenshots" class="alt" aria-labelledby="shots-title">
+  <section id="island" class="alt" aria-labelledby="island-title">
     <div class="wrap">
-      <p class="kicker">Screenshots</p>
-      <h2 id="shots-title">See it on iPhone</h2>
-      <p class="intro">Real screenshots from the game on iPhone. Swipe or scroll sideways to see them all.</p>
-      <ul class="gallery">
-        <li><figure><div class="phone"><picture><source type="image/avif" srcset="/assets/img/1-title-420.avif 420w, /assets/img/1-title-840.avif 840w" sizes="208px"><img src="/assets/img/1-title-420.jpg" srcset="/assets/img/1-title-420.jpg 420w, /assets/img/1-title-840.jpg 840w" sizes="208px" width="420" height="913" loading="lazy" decoding="async" alt="Title screen with the beetle and its dung ball in front of a sandcastle."></picture></div><figcaption>Pick Challenge Mode or High Score.</figcaption></figure></li>
-        <li><figure><div class="phone"><picture><source type="image/avif" srcset="/assets/img/2-town-420.avif 420w, /assets/img/2-town-840.avif 840w" sizes="208px"><img src="/assets/img/2-town-420.jpg" srcset="/assets/img/2-town-420.jpg 420w, /assets/img/2-town-840.jpg 840w" sizes="208px" width="420" height="913" loading="lazy" decoding="async" alt="Town street: a 2.01 m ball has just picked up a football, with litter, bins and a bench nearby."></picture></div><figcaption>Town: footballs, bins, buses and skyscrapers.</figcaption></figure></li>
-        <li><figure><div class="phone"><picture><source type="image/avif" srcset="/assets/img/3-beach-420.avif 420w, /assets/img/3-beach-840.avif 840w" sizes="208px"><img src="/assets/img/3-beach-420.jpg" srcset="/assets/img/3-beach-420.jpg 420w, /assets/img/3-beach-840.jpg 840w" sizes="208px" width="420" height="913" loading="lazy" decoding="async" alt="Beach: a 75 cm ball next to a beach ball, with a sandcastle and a deck chair ahead."></picture></div><figcaption>Beach: sandcastles, deck chairs and beach balls.</figcaption></figure></li>
-        <li><figure><div class="phone"><picture><source type="image/avif" srcset="/assets/img/4-desert-420.avif 420w, /assets/img/4-desert-840.avif 840w" sizes="208px"><img src="/assets/img/4-desert-420.jpg" srcset="/assets/img/4-desert-420.jpg 420w, /assets/img/4-desert-840.jpg 840w" sizes="208px" width="420" height="913" loading="lazy" decoding="async" alt="Desert: a 10.1 m ball beside an obelisk, with a cactus, a barn and the snowy mountain in the distance."></picture></div><figcaption>Desert: wells, cacti, obelisks and the pyramid.</figcaption></figure></li>
-        <li><figure><div class="phone"><picture><source type="image/avif" srcset="/assets/img/5-snow-420.avif 420w, /assets/img/5-snow-840.avif 840w" sizes="208px"><img src="/assets/img/5-snow-420.jpg" srcset="/assets/img/5-snow-420.jpg 420w, /assets/img/5-snow-840.jpg 840w" sizes="208px" width="420" height="913" loading="lazy" decoding="async" alt="Snowy mountain: a 2.45 m ball rolling across snow between snowy pine trees."></picture></div><figcaption>Snowy mountain: pines, igloos and the ice castle.</figcaption></figure></li>
-        <li><figure><div class="phone"><picture><source type="image/avif" srcset="/assets/img/6-countryside-420.avif 420w, /assets/img/6-countryside-840.avif 840w" sizes="208px"><img src="/assets/img/6-countryside-420.jpg" srcset="/assets/img/6-countryside-420.jpg 420w, /assets/img/6-countryside-840.jpg 840w" sizes="208px" width="420" height="913" loading="lazy" decoding="async" alt="Countryside: the beetle pushes an 18.8 cm ball among berries, apples, mushrooms and daisies."></picture></div><figcaption>Countryside: berries, apples and daisies first.</figcaption></figure></li>
-        <li><figure><div class="phone"><picture><source type="image/avif" srcset="/assets/img/7-rollers-420.avif 420w, /assets/img/7-rollers-840.avif 840w" sizes="208px"><img src="/assets/img/7-rollers-420.jpg" srcset="/assets/img/7-rollers-420.jpg 420w, /assets/img/7-rollers-840.jpg 840w" sizes="208px" width="420" height="913" loading="lazy" decoding="async" alt="The Rollers screen with four rollers to choose from."></picture></div><figcaption>New: unlock new rollers.</figcaption></figure></li>
+      <div class="head-row">
+        <h2 id="island-title">Five places. One hungry ball.</h2>
+        <p class="intro">A fresh island every run, and different music wherever you roll. And yes, the animals have something to say when you scoop them up.</p>
+      </div>
+      <ul class="places">
+        <li class="first">
+          <div class="crop"><picture><source type="image/avif" srcset="/assets/img/v12-city-420.avif 420w, /assets/img/v12-city-804.avif 804w" sizes="(min-width: 861px) 204px, 46vw"><img src="/assets/img/v12-city-420.jpg" srcset="/assets/img/v12-city-420.jpg 420w, /assets/img/v12-city-804.jpg 804w" sizes="(min-width: 861px) 204px, 46vw" width="420" height="913" loading="lazy" decoding="async" alt="A ball rolls down a town street past a vending machine, a street lamp and pigeons."></picture></div>
+          <h3>The town</h3>
+          <p>Start with bottle caps. End with skyscrapers.</p>
+        </li>
+        <li>
+          <div class="crop"><picture><source type="image/avif" srcset="/assets/img/v12-country-420.avif 420w, /assets/img/v12-country-804.avif 804w" sizes="(min-width: 861px) 204px, 46vw"><img src="/assets/img/v12-country-420.jpg" srcset="/assets/img/v12-country-420.jpg 420w, /assets/img/v12-country-804.jpg 804w" sizes="(min-width: 861px) 204px, 46vw" width="420" height="913" loading="lazy" decoding="async" alt="A ball covered in ducks and apples rolls through green fields towards giant hay bales."></picture></div>
+          <h3>The countryside</h3>
+          <p>Cows, sheep and hay bales. Something very big is waiting out here.</p>
+        </li>
+        <li>
+          <div class="crop"><picture><source type="image/avif" srcset="/assets/img/v12-beach-420.avif 420w, /assets/img/v12-beach-804.avif 804w" sizes="(min-width: 861px) 204px, 46vw"><img src="/assets/img/v12-beach-420.jpg" srcset="/assets/img/v12-beach-420.jpg 420w, /assets/img/v12-beach-804.jpg 804w" sizes="(min-width: 861px) 204px, 46vw" width="420" height="913" loading="lazy" decoding="async" alt="A ball picks up a sandcastle and beach balls on a sunny beach."></picture></div>
+          <h3>The beach</h3>
+          <p>Sandcastles don't stand a chance.</p>
+        </li>
+        <li>
+          <div class="crop"><picture><source type="image/avif" srcset="/assets/img/v12-desert-420.avif 420w, /assets/img/v12-desert-804.avif 804w" sizes="(min-width: 861px) 204px, 46vw"><img src="/assets/img/v12-desert-420.jpg" srcset="/assets/img/v12-desert-420.jpg 420w, /assets/img/v12-desert-804.jpg 804w" sizes="(min-width: 861px) 204px, 46vw" width="420" height="913" loading="lazy" decoding="async" alt="A ball stuck with cacti and clay pots rolls past two camels in the desert."></picture></div>
+          <h3>The desert</h3>
+          <p>Camels, cacti and, if you're big enough, the pyramid.</p>
+        </li>
+        <li>
+          <div class="crop"><picture><source type="image/avif" srcset="/assets/img/v12-snow-420.avif 420w, /assets/img/v12-snow-804.avif 804w" sizes="(min-width: 861px) 204px, 46vw"><img src="/assets/img/v12-snow-420.jpg" srcset="/assets/img/v12-snow-420.jpg 420w, /assets/img/v12-snow-804.jpg 804w" sizes="(min-width: 861px) 204px, 46vw" width="420" height="913" loading="lazy" decoding="async" alt="A ball rolls through snowmen and snow hares on the snowy mountain."></picture></div>
+          <h3>The snowy mountain</h3>
+          <p>Snowmen first. Then the ice castle.</p>
+        </li>
       </ul>
     </div>
   </section>
 
   <section id="modes" aria-labelledby="modes-title">
     <div class="wrap">
-      <p class="kicker">Game modes</p>
-      <h2 id="modes-title">Two ways to play</h2>
-      <p class="intro">Runs are short, so it's always time for one more.</p>
-      <div class="modes">
-        <article class="mode wood">
-          <h3><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M10 2h4M12 2v3"/></svg>Challenge Mode</h3>
-          <p>Race the clock to a goal size. Three difficulties, from a relaxed roll to a frantic sprint. Every stop costs you, so keep moving.</p>
+      <p class="new-tag"><!-- build:copy dung-ball-island new-tag -->Coming in version 1.2<!-- /build --></p>
+      <h2 id="modes-title">Three ways to roll</h2>
+      <div class="ways">
+        <article class="way lead wood" id="leaderboard">
+          <h3>Speed Roll</h3>
+          <p>One goal a day, on one island that's the same for everyone. Get there fastest and climb the Game Center leaderboard, because tomorrow it all starts again.</p>
         </article>
-        <article class="mode wood">
-          <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"/></svg>High Score</h3>
+        <article class="way wood">
+          <h3>Challenge Mode</h3>
+          <p>A goal size, a minute on the clock, and three difficulties. Every stop costs you.</p>
+        </article>
+        <article class="way wood">
+          <h3>Free Roll</h3>
           <p>Three minutes. No goal. Just you, your ball and the island. How big can you get?</p>
-          <p class="big-stat">3:00</p>
-        </article>
-      </div>
-      <div class="new-feature wood">
-        <div class="phone"><picture><source type="image/avif" srcset="/assets/img/7-rollers-420.avif 420w, /assets/img/7-rollers-840.avif 840w" sizes="170px"><img src="/assets/img/7-rollers-420.jpg" srcset="/assets/img/7-rollers-420.jpg 420w, /assets/img/7-rollers-840.jpg 840w" sizes="170px" width="420" height="913" loading="lazy" decoding="async" alt="The Rollers screen: Classic, Silver and Gold beetles and a Spider to roll with."></picture></div>
-        <div>
-          <p class="new-tag">New in version 1.1</p>
-          <h3>New rollers to unlock</h3>
-          <p>Roll as a silver beetle, a gold one, or a rare spider that plays by its own rules. How do you unlock them? Keep rolling and find out.</p>
-          <p>Plus a brand-new soundtrack for every corner of the island.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="island" class="alt" aria-labelledby="island-title">
-    <div class="wrap">
-      <p class="kicker">The island</p>
-      <h2 id="island-title">Five places to roll up</h2>
-      <p class="intro">Five very different places, laid out differently every run, each packed with things to roll up.</p>
-      <div class="areas">
-        <article class="area">
-          <picture><source type="image/avif" srcset="/assets/img/area-town-480.avif 480w, /assets/img/area-town-960.avif 960w" sizes="(min-width: 961px) 340px, (min-width: 621px) 46vw, 92vw"><img src="/assets/img/area-town-480.jpg" srcset="/assets/img/area-town-480.jpg 480w, /assets/img/area-town-960.jpg 960w" sizes="(min-width: 961px) 340px, (min-width: 621px) 46vw, 92vw" width="480" height="360" loading="lazy" decoding="async" alt="The town: low-poly street with an office block, phone booth, mailboxes, street lamps and traffic."></picture>
-          <div class="body">
-            <h3>The town</h3>
-            <p>Busy streets full of traffic, pigeons and dogs. Start with bottle caps. End with skyscrapers.</p>
-          </div>
-        </article>
-        <article class="area">
-          <picture><source type="image/avif" srcset="/assets/img/area-countryside-480.avif 480w, /assets/img/area-countryside-960.avif 960w" sizes="(min-width: 961px) 340px, (min-width: 621px) 46vw, 92vw"><img src="/assets/img/area-countryside-480.jpg" srcset="/assets/img/area-countryside-480.jpg 480w, /assets/img/area-countryside-960.jpg 960w" sizes="(min-width: 961px) 340px, (min-width: 621px) 46vw, 92vw" width="480" height="360" loading="lazy" decoding="async" alt="The countryside: bushes, berries, apples and mushrooms in green grass, with a building behind."></picture>
-          <div class="body">
-            <h3>The countryside</h3>
-            <p>Fields and woods where cows, sheep and rabbits wander. Something very big is waiting out here.</p>
-          </div>
-        </article>
-        <article class="area">
-          <picture><source type="image/avif" srcset="/assets/img/area-desert-480.avif 480w, /assets/img/area-desert-960.avif 960w" sizes="(min-width: 961px) 340px, (min-width: 621px) 46vw, 92vw"><img src="/assets/img/area-desert-480.jpg" srcset="/assets/img/area-desert-480.jpg 480w, /assets/img/area-desert-960.jpg 960w" sizes="(min-width: 961px) 340px, (min-width: 621px) 46vw, 92vw" width="480" height="360" loading="lazy" decoding="async" alt="The desert: sand dunes with an obelisk and a cactus, and the snowy mountain in the distance."></picture>
-          <div class="body">
-            <h3>The desert</h3>
-            <p>Sandy dunes with scorpions, camels and tumbleweeds. Keep rolling and the pyramid is yours.</p>
-          </div>
-        </article>
-        <article class="area">
-          <picture><source type="image/avif" srcset="/assets/img/area-snow-480.avif 480w, /assets/img/area-snow-960.avif 960w" sizes="(min-width: 961px) 340px, (min-width: 621px) 46vw, 92vw"><img src="/assets/img/area-snow-480.jpg" srcset="/assets/img/area-snow-480.jpg 480w, /assets/img/area-snow-960.jpg 960w" sizes="(min-width: 961px) 340px, (min-width: 621px) 46vw, 92vw" width="480" height="360" loading="lazy" decoding="async" alt="The snowy mountain: a snow slope with low-poly pine trees dusted in snow."></picture>
-          <div class="body">
-            <h3>The snowy mountain</h3>
-            <p>A snowy peak with mountain goats, yaks and snowmen. Can you roll up the ice castle?</p>
-          </div>
-        </article>
-        <article class="area">
-          <picture><source type="image/avif" srcset="/assets/img/area-beach-480.avif 480w, /assets/img/area-beach-960.avif 960w" sizes="(min-width: 961px) 340px, (min-width: 621px) 46vw, 92vw"><img src="/assets/img/area-beach-480.jpg" srcset="/assets/img/area-beach-480.jpg 480w, /assets/img/area-beach-960.jpg 960w" sizes="(min-width: 961px) 340px, (min-width: 621px) 46vw, 92vw" width="480" height="360" loading="lazy" decoding="async" alt="The beach: pale sand with a sandcastle and a striped deck chair, with grassy hills behind."></picture>
-          <div class="body">
-            <h3>The beach</h3>
-            <p>Sun, sand and scuttling crabs. Start with seashells and work your way up to the lighthouse.</p>
-          </div>
-        </article>
-        <article class="area note">
-          <h3>Over 120 things to roll up</h3>
-          <p>From tiny seeds to towering landmarks. And yes, the animals have something to say when you scoop them up.</p>
-          <p><!-- build:cta dung-ball-island button web-island --><a class="wood-btn" href="https://apps.apple.com/app/dung-ball-island/id6840506176?pt=129891833&amp;ct=web-island&amp;mt=8" data-cta="island">Start rolling, free</a><!-- /build --></p>
         </article>
       </div>
     </div>
   </section>
 
-  <section id="leaderboard" aria-labelledby="lb-title">
+  <section id="collection" class="meadow" aria-labelledby="book-title">
+    <div class="wrap meadow-grid">
+      <div>
+        <p class="new-tag"><!-- build:copy dung-ball-island new-tag -->Coming in version 1.2<!-- /build --></p>
+        <h2 id="book-title">Catch it once, keep it forever</h2>
+        <p class="intro">Your best finds go into your Collection: people, animals, landmarks and a few things that are very good at hiding.</p>
+        <p class="intro">There are new rollers to unlock, too. How? Keep rolling and find out.</p>
+        <p><!-- build:cta dung-ball-island button web-island --><a class="wood-btn" href="https://apps.apple.com/app/dung-ball-island/id6840506176?pt=129891833&amp;ct=web-island&amp;mt=8" data-cta="island">Start rolling, free</a><!-- /build --></p>
+      </div>
+      <div class="phone"><picture><source type="image/avif" srcset="/assets/img/v12-collection-420.avif 420w, /assets/img/v12-collection-804.avif 804w" sizes="(min-width: 861px) 300px, 74vw"><img src="/assets/img/v12-collection-420.jpg" srcset="/assets/img/v12-collection-420.jpg 420w, /assets/img/v12-collection-804.jpg 804w" sizes="(min-width: 861px) 300px, 74vw" width="420" height="913" loading="lazy" decoding="async" alt="The Collection screen: islanders already found, such as a skateboarder and a balloon vendor, and dark shapes still to find."></picture></div>
+    </div>
+  </section>
+
+  <section id="developer" aria-labelledby="dev-title">
     <div class="wrap">
-      <div class="split">
+      <div class="dev">
+        <picture><source type="image/avif" srcset="/assets/img/icon-160.avif"><img src="/assets/img/icon-160.jpg" width="96" height="96" loading="lazy" decoding="async" alt="Dung Ball Island app icon: a black beetle pushing a dung ball dotted with marbles."></picture>
         <div>
-          <p class="kicker">Game Center</p>
-          <h2 id="lb-title">How big can you get?</h2>
-          <p>Post your biggest ball to the High Score leaderboard on Game Center and see how you measure up against other players.</p>
-        </div>
-        <div class="score-card" role="img" aria-label="In-game size readout: Your dung ball, 10.1 metres, High Score mode, no goal.">
-          <div class="cap">Your dung ball</div>
-          <div class="size">10.1 m</div>
-          <p class="sub">High Score · no goal</p>
+          <h2 id="dev-title">Made by one indie developer</h2>
+          <p>Dung Ball Island is made by <strong>Kevin Quang Bao Nguyen</strong>, an independent iPhone game developer. Questions, bug reports and ideas are welcome at <a href="mailto:dbisupport@icloud.com">dbisupport@icloud.com</a>.</p>
+          <p>See <a href="/">all games by Kevin Quang Bao Nguyen</a>.</p>
         </div>
       </div>
-      <ul class="features" aria-label="More to enjoy">
-        <li><b>A new island every run</b><span>No two games look the same.</span></li>
-        <li><b>Music for every area</b><span>The soundtrack shifts as you roll from place to place.</span></li>
-        <li><b>Noisy animals</b><span>Moo, bark, quack, bleat.</span></li>
-        <li><b>Feel every catch</b><span>Haptic feedback for pickups, bumps and milestones.</span></li>
-        <li><b>No account needed</b><span>Open the app and roll.</span></li>
-        <li><b>Small download</b><span>About 15 MB.</span></li>
-      </ul>
     </div>
   </section>
 
   <section id="faq" class="alt" aria-labelledby="faq-title">
     <div class="wrap">
-      <p class="kicker">FAQ</p>
       <h2 id="faq-title">Questions about Dung Ball Island</h2>
       <div class="faq">
         <article>
@@ -446,11 +420,11 @@
         </article>
         <article>
           <h3>What are the game modes?</h3>
-          <p>Two. <strong>Challenge Mode</strong>: reach a goal size before the clock runs out, on Easy, Normal or Hard. <strong>High Score</strong>: three minutes to grow as big as you can, with a Game Center leaderboard.</p>
+          <p><!-- build:copy dung-ball-island faq-modes -->Version 1.1 has two. <strong>Challenge Mode</strong>: reach a goal size before the clock runs out, on Easy, Normal or Hard. <strong>High Score</strong>: three minutes to grow as big as you can, with a Game Center leaderboard. Version 1.2, the next update, has three. <strong>Speed Roll</strong>: reach the day's goal size as fast as you can, on an island that's the same for everyone. <strong>Challenge Mode</strong>: reach a goal size in one minute, on Easy, Normal or Hard. <strong>Free Roll</strong>: three minutes to grow as big as you can.<!-- /build --></p>
         </article>
         <article>
           <h3>Can you compete on leaderboards?</h3>
-          <p>Yes. High Score mode has a Game Center leaderboard, so you can compare your biggest ball with other players.</p>
+          <p><!-- build:copy dung-ball-island faq-leaderboard -->Yes. High Score mode has a Game Center leaderboard, so you can compare your biggest ball with other players. From version 1.2, the next update, the leaderboard is for Speed Roll instead: the fastest time on the day's island.<!-- /build --></p>
         </article>
         <article>
           <h3>What objects can you collect?</h3>
@@ -458,7 +432,7 @@
         </article>
         <article>
           <h3>Does Dung Ball Island contain advertisements?</h3>
-          <p>Yes. The game is free and shows ads from Google AdMob. A full-screen ad can appear after every third finished run, when you leave the results card, and you can choose to watch an ad to keep a run going. There are no ads during play. Your ad and tracking choices are explained in the <a href="/privacy.html">privacy policy</a>.</p>
+          <p><!-- build:copy dung-ball-island faq-ads -->Yes. The game is free and shows ads from Google AdMob. A full-screen ad can appear after every third finished run, when you leave the results card, and you can choose to watch an ad to keep a run going. There are no ads during play. Your ad and tracking choices are explained in the <a href="/privacy.html">privacy policy</a>.<!-- /build --></p>
         </article>
         <article>
           <h3>What devices support Dung Ball Island?</h3>
@@ -474,21 +448,7 @@
           <p>It isn't affiliated with Katamari Damacy or Bandai Namco.</p>
         </article>
       </div>
-      <p style="margin-top:24px">More help, including sound and score questions, is on the <a href="/support.html">support page</a>.</p>
-    </div>
-  </section>
-
-  <section id="developer" aria-labelledby="dev-title">
-    <div class="wrap">
-      <div class="dev">
-        <picture><source type="image/avif" srcset="/assets/img/icon-160.avif"><img src="/assets/img/icon-160.jpg" width="96" height="96" loading="lazy" decoding="async" alt="Dung Ball Island app icon: a black beetle pushing a dung ball dotted with marbles."></picture>
-        <div>
-          <p class="kicker">The developer</p>
-          <h2 id="dev-title">Made by one indie developer</h2>
-          <p>Dung Ball Island is made by <strong>Kevin Quang Bao Nguyen</strong>, an independent iPhone game developer. Questions, bug reports and ideas are welcome at <a href="mailto:dbisupport@icloud.com">dbisupport@icloud.com</a>.</p>
-          <p>See <a href="/">all games by Kevin Quang Bao Nguyen</a>.</p>
-        </div>
-      </div>
+      <p class="disclaimer">More help, including sound and score questions, is on the <a href="/support.html">support page</a>.</p>
     </div>
   </section>
 
@@ -531,5 +491,6 @@
     <small>© 2026 Kevin Quang Bao Nguyen. Apple, the Apple logo, iPhone and Game Center are trademarks of Apple Inc. App Store is a service mark of Apple Inc.</small>
   </div>
 </footer><!-- /build -->
+<script src="/assets/gameplay.js" defer></script>
 </body>
 </html>

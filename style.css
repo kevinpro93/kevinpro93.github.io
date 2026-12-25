@@ -440,3 +440,75 @@ body.theme-pharmacy-rush .hero-art .phone.main { position: relative; left: auto;
   .trailer-side { padding: 0; text-align: center; }
   .trailer-controls { flex-direction: row; justify-content: center; }
 }
+
+/* ======================================================================
+   Dung Ball Island landing page (body.page-game): the ball's growth sets the layout.
+   ====================================================================== */
+.page-game section { padding: 88px 0; }
+.page-game section h2 { font-size: clamp(2rem, 4.6vw, 3.1rem); font-weight: 900; letter-spacing: -.02em; text-wrap: balance; }
+.page-game .hero { padding: 36px 0 28px; }
+.page-game .hero-grid { align-items: center; }
+.page-game .hero-copy { padding: 0 0 72px; }
+.page-game .cloud.c2 { right: 38%; top: 40px; }
+.page-game .hero-art { display: block; min-height: 0; }
+.page-game .hero-art .phone.main { position: relative; left: auto; bottom: auto; width: 100%; margin: 0; order: 2; }
+.page-game .trailer-controls button:hover { background: var(--wood); }
+.page-game .hero .media-note { color: var(--ink); }
+
+/* Four moments, each bigger than the last */
+.growth { list-style: none; padding: 0; margin: 48px 0 0; display: grid; grid-template-columns: .72fr .9fr 1.2fr 1.5fr; grid-template-rows: auto auto; gap: 0 20px; }
+.growth li { display: grid; grid-row: span 2; grid-template-rows: subgrid; }
+.growth .crop { align-self: end; background: var(--wood); }
+.growth .crop img { aspect-ratio: 4 / 5; object-position: 50% 42%; }
+.growth b { display: block; margin-top: 14px; font: 900 clamp(1.5rem, 2.6vw, 2.1rem)/1.1 var(--round); color: var(--rust); }
+.growth span { color: var(--ink-2); }
+.growth li:first-child .crop img { object-position: 50% 62%; }
+.gestures-row { grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 56px; }
+
+.places { list-style: none; padding: 0; margin: 44px 0 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; }
+.places .crop { border-radius: 20px; background: var(--wood); }
+.places .crop img { aspect-ratio: 3 / 4; object-position: 50% 50%; }
+.places h3 { margin: 16px 0 4px; }
+.places p { margin: 0; color: var(--ink-2); font-size: .98rem; }
+
+.ways { display: grid; grid-template-columns: 1.35fr 1fr; gap: 22px; margin-top: 28px; }
+.way { padding: 26px 28px; }
+.way h3 { font-size: 1.5rem; }
+.way p { margin: 0; }
+.way.lead { grid-row: span 2; display: flex; flex-direction: column; justify-content: center; padding: 40px; }
+.way.lead h3 { font-size: clamp(2.1rem, 4.4vw, 3.2rem); font-weight: 900; color: var(--rust); }
+.way.lead p { font-size: 1.2rem; max-width: 26em; }
+
+.meadow { background: #2f6f1b; color: #fff; overflow: hidden; }
+.meadow-grid { display: grid; grid-template-columns: 1fr 300px; gap: 72px; align-items: center; }
+.meadow .intro { max-width: 30em; }
+.page-game .meadow { padding: 72px 0; }
+.page-game .faq { gap: 0 56px; }
+.page-game .faq article { background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 20px 0; }
+.page-game .disclaimer { background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 20px 0 0; margin: 0; }
+.page-game .final { padding-bottom: 148px; }
+
+@media (max-width: 860px) {
+  .page-game section { padding: 60px 0; }
+  .page-game .hero { padding: 24px 0 0; }
+  .page-game .hero-copy { padding: 0 0 20px; }
+  .page-game .cloud.c2 { right: 3%; top: 110px; }
+  .page-game .hero-art { height: auto; margin: 12px 0 0; overflow: visible; }
+  .page-game .hero-art .phone.main { width: min(270px, 74vw); order: 0; }
+  .growth { display: block; margin-top: 28px; }
+  .growth li { display: block; margin: 0 0 32px; }
+  .growth li:nth-child(1) .crop { width: 46%; }
+  .growth li:nth-child(2) .crop { width: 62%; }
+  .growth li:nth-child(3) .crop { width: 80%; }
+  .growth b { font-size: 1.8rem; }
+  .gestures-row { grid-template-columns: 1fr; margin-top: 8px; gap: 16px; }
+  .places { grid-template-columns: 1fr 1fr; gap: 28px 16px; margin-top: 28px; }
+  .places .first { grid-column: 1 / -1; }
+  .places .first .crop img { aspect-ratio: 4 / 3; object-position: 50% 56%; }
+  .ways { grid-template-columns: 1fr; }
+  .way.lead { padding: 28px; }
+  .meadow-grid { grid-template-columns: 1fr; gap: 36px; justify-items: center; }
+  .meadow-grid .phone { width: min(270px, 74vw); }
+  .page-game .meadow { padding: 60px 0; }
+  .page-game .final { padding-bottom: 124px; }
+}
