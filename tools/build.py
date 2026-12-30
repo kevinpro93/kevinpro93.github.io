@@ -41,7 +41,6 @@ import re
 import subprocess
 import time
 import sys
-import urllib.request
 from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -504,8 +503,11 @@ def lookup(app_id):
     for country in ("us", "ca", "gb", "au"):
         # cache-buster: Apple's lookup is CDN-cached and can serve a previous version for hours
         url = f"https://itunes.apple.com/lookup?id={app_id}&country={country}&nc={int(time.time())}"
-        with urllib.request.urlopen(url, timeout=20) as r:
-            d = json.load(r)
+        # curl, because urllib can hang past its own timeout on some networks
+        r = subprocess.run(["curl", "-sS", "--fail", "--max-time", "20", url], capture_output=True, text=True)
+        if r.returncode:
+            sys.exit(f"Could not reach the App Store ({r.stderr.strip()}). Nothing changed.")
+        d = json.loads(r.stdout)
         if d.get("resultCount"):
             return d["results"][0], country
     return None, None
@@ -556,6 +558,7 @@ def release(slug, app_id, force=False):
         "contentRating": g.get("contentRating") or res.get("trackContentRating") or res.get("contentAdvisoryRating"),
         "operatingSystem": f"iOS {res['minimumOsVersion']} or later" if res.get("minimumOsVersion") else g["operatingSystem"],
     })
+    g["chips"] = [g["fileSize"] if re.fullmatch(r"[\d.]+ MB", c) else c for c in g.get("chips", [])]
     with open(DATA, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
         f.write("\n")

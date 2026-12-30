@@ -2,22 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://kevinpro93.github.io/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://kevinpro93.github.io/dung-ball-island/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <image:image><image:loc>https://kevinpro93.github.io/assets/img/1-title-840.jpg</image:loc></image:image>
-    <image:image><image:loc>https://kevinpro93.github.io/assets/img/2-town-840.jpg</image:loc></image:image>
-    <image:image><image:loc>https://kevinpro93.github.io/assets/img/3-beach-840.jpg</image:loc></image:image>
-    <image:image><image:loc>https://kevinpro93.github.io/assets/img/4-desert-840.jpg</image:loc></image:image>
-    <image:image><image:loc>https://kevinpro93.github.io/assets/img/5-snow-840.jpg</image:loc></image:image>
-    <image:image><image:loc>https://kevinpro93.github.io/assets/img/6-countryside-840.jpg</image:loc></image:image>
-    <image:image><image:loc>https://kevinpro93.github.io/assets/img/7-rollers-840.jpg</image:loc></image:image>
+    <lastmod>2026-12-30</lastmod>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/img/v12-tiny-804.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/img/v12-city-804.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/img/v12-country-804.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/img/v12-beach-804.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/img/v12-desert-804.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/img/v12-snow-804.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/img/v12-giant-804.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/img/v12-collection-804.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://kevinpro93.github.io/support.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://kevinpro93.github.io/privacy.html</loc>
@@ -25,19 +26,14 @@
   </url>
   <url>
     <loc>https://kevinpro93.github.io/pharmacy-rush/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <image:image><image:loc>https://kevinpro93.github.io/assets/pharmacy-rush/1-title-840.jpg</image:loc></image:image>
-    <image:image><image:loc>https://kevinpro93.github.io/assets/pharmacy-rush/2-shelf-840.jpg</image:loc></image:image>
-    <image:image><image:loc>https://kevinpro93.github.io/assets/pharmacy-rush/3-count-840.jpg</image:loc></image:image>
-    <image:image><image:loc>https://kevinpro93.github.io/assets/pharmacy-rush/4-label-840.jpg</image:loc></image:image>
-    <image:image><image:loc>https://kevinpro93.github.io/assets/pharmacy-rush/5-times-up-840.jpg</image:loc></image:image>
-    <image:image><image:loc>https://kevinpro93.github.io/assets/pharmacy-rush/6-nine-bottles-840.jpg</image:loc></image:image>
-    <image:image><image:loc>https://kevinpro93.github.io/assets/pharmacy-rush/7-phone-840.jpg</image:loc></image:image>
-    <image:image><image:loc>https://kevinpro93.github.io/assets/pharmacy-rush/8-vaccine-840.jpg</image:loc></image:image>
+    <lastmod>2026-12-30</lastmod>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/pharmacy-rush/v12-count-804.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/pharmacy-rush/v12-nine-bottles-804.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/pharmacy-rush/v12-vaccine-804.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://kevinpro93.github.io/pharmacy-rush/support.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://kevinpro93.github.io/pharmacy-rush/privacy.html</loc>
