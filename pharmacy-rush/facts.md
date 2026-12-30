@@ -1,6 +1,6 @@
 # Pharmacy Rush
 
-> Fast arcade pharmacy game for iPhone by independent developer Kevin Quang Bao Nguyen. Facts are taken from version 1.1 of the game and its App Store listing. It was first released on the App Store on 18 December 2026; version 1.1 followed on 20 December 2026. The game is a work of fiction made for fun: it is not a training tool and gives no medical or pharmaceutical advice. Official page: https://kevinpro93.github.io/pharmacy-rush/
+> Fast arcade pharmacy game for iPhone by independent developer Kevin Quang Bao Nguyen. Facts are taken from version 1.2 of the game and its App Store listing. It was first released on the App Store on 18 December 2026; version 1.1 followed on 20 December 2026 and version 1.2 on 29 December 2026. The game is a work of fiction made for fun: it is not a training tool and gives no medical or pharmaceutical advice. Official page: https://kevinpro93.github.io/pharmacy-rush/
 
 ## At a glance
 
@@ -8,12 +8,13 @@
 - Developer and publisher: Kevin Quang Bao Nguyen, a pharmacist turned indie game developer
 - Designed by a real pharmacist. Inspired by the everyday chaos of working behind a pharmacy counter, Pharmacy Rush turns the dispensing experience into a fast-paced arcade challenge.
 - Contact: dbisupport@icloud.com
-- Platform: iPhone, requires iOS 17.0 or later, portrait. About 29.7 MB. English. Rated 13+.
+- Platform: iPhone, requires iOS 17.0 or later, portrait. About 36.2 MB. English. Rated 13+.
 - Price: free. No in-app purchases.
 - Download: https://apps.apple.com/app/pharmacy-rush/id6842560988 (App Store ID 6842560988). This is the only official source.
 - Genre: arcade, time management, simulation. Single player.
 - Game Center: one leaderboard for the final score.
 - Ads: one optional rewarded ad from Google AdMob. At the end of a shift you can choose to watch it to get 30 seconds back and keep going, once per shift. You never have to watch an ad to play.
+- Ad measurement: from version 1.2 the app includes Meta's software, to count installs and play that come from the developer's own Facebook and Instagram ads. See the privacy policy.
 - No account or sign-up needed.
 - Website: https://kevinpro93.github.io/pharmacy-rush/  Support: https://kevinpro93.github.io/pharmacy-rush/support.html  Privacy: https://kevinpro93.github.io/pharmacy-rush/privacy.html
 
@@ -26,6 +27,13 @@ The player works a shift behind the counter of a 3D pharmacy. The shift clock st
 3. Label: the label bobs up and down, then swings. Tap to set its height, then tap to set its tilt so it lines up with the dotted box on the vial. Perfect, great and good labels add 10, 5 or 2 seconds; a crooked or misplaced label costs time.
 
 Right answers add time and points, and being quick earns extra seconds. Mistakes take time away. The shift ends when the clock reaches zero.
+
+## New in version 1.2
+
+- Tablets tumble and settle in the vial with real physics.
+- The walk-in vaccine has a new, more lifelike arm.
+- The music keeps playing, muffled, while the game is paused, and the pause screen hides the counting tray.
+- Fixed hints that could stay on screen after a restart.
 
 ## Scoring
 
@@ -40,14 +48,14 @@ As more prescriptions are filled, in roughly this order:
 - The desk phone rings with patients' questions; answer and hang up to get back to work. Hanging up on a patient too early costs 10 seconds.
 - Look-alike drugs at other strengths appear on the shelf, then the same drug as tablets and as capsules.
 - The doctor's office calls to change the prescription mid-fill.
-- Walk-in vaccine patients (new in 1.1, from 10 fills): a patient walks in mid-prescription and you go to the vaccine station. See below.
+- Walk-in vaccine patients (from 10 fills): a patient walks in mid-prescription and you go to the vaccine station. See below.
 - Stray pills from another bottle get mixed into the pour and must be kept out of the trough.
-- The lights can fail for a few seconds while the clock keeps running (from 60 fills in 1.1).
+- The lights can fail for a few seconds while the clock keeps running (from 60 fills).
 - VIP prescriptions (controlled C-II drugs, about one in four): the clock runs faster and every penalty is doubled.
 
 Drug names use tall-man lettering for look-alike pairs (for example hydrOXYzine and hydrALAZINE), the way real stock bottles do. The catalogue has 101 drug names.
 
-## Walk-in vaccines (new in 1.1)
+## Walk-in vaccines (since 1.1)
 
 From 10 fills, a patient can walk in for a vaccine in the middle of picking, counting or labelling. The camera moves to the vaccine station, where a 3D arm waits, and the shift clock keeps running the whole time. A vaccine is a rhythm sequence of seven targets: the four steps of the shot plus three extra circles.
 
@@ -60,7 +68,7 @@ A perfect hit adds 3 seconds, a good one 1 second; a miss costs 5 seconds. The r
 
 ## Other features
 
-- First-time hints (new in 1.1): on the first prescription a hand points to the right bottle if you're stuck, and shows how to sweep with the spatula.
+- First-time hints: on the first prescription a hand points to the right bottle if you're stuck, and shows how to sweep with the spatula.
 - The leaderboard is a corner icon on the title screen once Game Center has signed in, and a button on the Time's up card.
 
 - A 3D storefront and pharmacy built in SceneKit.

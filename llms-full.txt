@@ -8,7 +8,7 @@
 
 Status: available on the App Store since 2026-12-16: https://apps.apple.com/app/dung-ball-island/id6840506176
 
-> Free 3D ball-rolling and object-collecting game for iPhone by independent developer Kevin Quang Bao Nguyen. Facts are taken from version 1.1 of the game (20 December 2026) and its App Store listing. Version 1.0 was released on 16 December 2026. Official page: https://kevinpro93.github.io/dung-ball-island/
+> Free 3D ball-rolling and object-collecting game for iPhone by independent developer Kevin Quang Bao Nguyen. Facts are taken from version 1.2 of the game (30 December 2026) and its App Store listing. Version 1.0 was released on 16 December 2026. Official page: https://kevinpro93.github.io/dung-ball-island/
 
 ## At a glance
 
@@ -18,71 +18,80 @@ Status: available on the App Store since 2026-12-16: https://apps.apple.com/app/
 - Platform: iPhone, iOS 17.0 or later (App Store lists it as "Only for iPhone")
 - Download: https://apps.apple.com/app/dung-ball-island/id6840506176 (App Store ID 6840506176). This is the only official source.
 - Price: free. No in-app purchases.
-- Ads: Google AdMob. A full-screen ad can appear after every third finished run, when the player leaves the results card. No ads during play. Players can also choose to watch a rewarded ad to continue a run once, for 15 extra seconds; the next full-screen ad is then skipped. iOS asks for tracking permission; players in the EEA, UK and Switzerland get a consent form and can change it later in the game's Settings.
-- Size: about 15.2 MB. Language: English. Age rating: 4+.
-- Version 1.1, released 20 December 2026 (first released 16 December 2026).
+- Ads: Google AdMob. A full-screen ad can appear after about three games or four minutes of play, whichever comes first, when the player finishes, restarts or leaves a run. No ads during play. Players can also choose to watch a rewarded ad to continue a run once, for 15 extra seconds; no full-screen ad follows within three minutes of it. iOS asks for tracking permission; players in the EEA, UK and Switzerland get a consent form and can change it later in the game's Settings.
+- Ad measurement: from version 1.2 the app includes Meta's software, to see whether the developer's own Facebook and Instagram ads work. See the privacy policy.
+- Size: about 25.7 MB. Language: English. Age rating: 4+.
+- Version 1.2, released 30 December 2026 (first released 16 December 2026; version 1.1 followed on 20 December 2026).
 - Genre: casual arcade; 3D ball rolling; object collecting and growing. Single player.
-- Game Center: one leaderboard (High Score mode).
+- Game Center: one daily leaderboard (Speed Roll).
 - No account or sign-up needed.
 - Website: https://kevinpro93.github.io/dung-ball-island/  Support: https://kevinpro93.github.io/support.html  Privacy: https://kevinpro93.github.io/privacy.html
 
 ## How it plays
 
-The player is a dung beetle pushing a dung ball. Rolling the ball over anything smaller than it makes that thing stick, and the ball grows. Bigger things block the ball until it has grown enough to pick them up. The ball starts at 15 cm across. Long objects that are picked up poke out of the ball and make it bump and wobble as it rolls. At size milestones the camera pulls back with a burst. Every run builds a new island with a new coastline, layout and starting point.
+The player is a dung beetle pushing a dung ball. Rolling the ball over anything smaller than it makes that thing stick, and the ball grows. Bigger things block the ball until it has grown enough to pick them up. The ball starts at 15 cm across. Every Challenge Mode and Free Roll run builds a new island with a new layout and starting point; Speed Roll uses one island a day, the same for everyone. The ball can roll through lagoons and ponds and up onto jetties.
 
 ## Controls (touch)
 
 - Drag to steer: drag up to roll, diagonally to turn, straight sideways to sidestep.
 - Flick up to dash: a quick burst of speed; a dash can't be steered.
+- Keep pushing to climb (new in 1.2): hold the ball against something too big to roll up; if it's no taller than the ball, the ball goes over it.
 - Scrub up and down to charge: let go for a faster, longer dash.
 - Double tap to turn around: the beetle hops over the ball to the other side.
 - Press and hold to look around: the ball stops and the beetle turns on the spot.
-The controls are shown before the first run and can be reopened from Controls on the title screen.
+The controls are shown before the first run and can be reopened from the gear on the title screen.
 
 ## Game modes
 
-Challenge Mode: grow the ball to the goal size before the clock runs out.
-Every level is 60 seconds (since 1.1).
-- Easy: reach 1 m, with many more small objects at the start
-- Normal: reach 1 m
-- Hard: reach 1.5 m
+Speed Roll (new in 1.2): reach the day's goal size as fast as possible. Everyone gets the same island and the same goal, and both change every day at 00:00 UTC. The best times are on a Game Center leaderboard that starts afresh each day.
+
+Challenge Mode: grow the ball to the goal size before the clock runs out. Every level is 60 seconds.
+- Easy: reach 2 m
+- Normal: reach 3 m
+- Hard: reach 5 m
 No leaderboard.
 
-High Score: 3 minutes to grow as big as possible, with no goal. The final size is posted to the Game Center High Score leaderboard (shown in metres) if the player is signed in to Game Center. A "New record!" banner appears when the player beats their best size during a run. The best size is also saved on the device.
+Free Roll (new in 1.2): 3 minutes to grow as big as possible, with no goal and no leaderboard. The best size is saved on the device.
 
-## Rollers (new in 1.1)
+Speed Roll and Free Roll replace the High Score mode of versions 1.0 and 1.1.
 
-Players roll as the Classic black beetle, and can unlock three more rollers: Silver, Gold and a rare Spider. The spider moves faster and as fast backwards and sideways as forwards, but it cannot dash. How each roller unlocks is deliberately left for players to discover. Pick a roller from Rollers on the title screen.
+## Rollers
 
-## Areas and every collectible object (version 1.1)
+Players roll as the Classic black beetle and can unlock others, including Silver, Gold and a rare Spider. The spider moves faster and as fast backwards and sideways as forwards, but it cannot dash. How each roller unlocks is deliberately left for players to discover. Pick a roller from Rollers on the title screen.
 
-124 kinds of objects in total: the 123 below plus a rare spider that turns up only occasionally. Object sizes were made more consistent in 1.1. Each area has its own music, which changes as the player rolls between areas. Animals make sounds (moo, bark, quack, bleat) when picked up. Objects are listed from smallest to largest.
+## Collection (new in 1.2)
 
-### Town (35 objects)
+A book of the things, people and rare places the player has found, kept between runs on the device.
+
+## Areas and objects (version 1.2)
+
+More than 180 kinds of objects in total, plus the people who live on the island. The lists below are examples for each area, roughly from smallest to largest; some rarer finds are left for players to discover. Each area has its own music, which changes as the player rolls between areas.
+
+### Town
 
 A grid of streets. Cars, buses and delivery vans drive on the roads; pigeons and dogs roam.
 
 Bolt, Bottle cap, Coin, Marble, Battery, Matchbox, Coffee cup, Football, Pencil, Sneaker, Tin can, Pigeon, Traffic cone, Broom, Fire hydrant, Rubbish bin, Dog, Mailbox, Park bench, Phone booth, Vending machine, Car, Street lamp, Bus, Delivery van, House, Shop, Office, Statue, Clock tower, Water tower, Church, Apartment block, Ferris wheel, Skyscraper.
 
-### Countryside (31 objects)
+### Countryside
 
 Rolling fields and woods. Ducks, rabbits, sheep and cows wander; tractors drive slowly.
 
 Clover leaf, Seed, Berry, Pebble, Acorn, Daisy, Twig, Mushroom, Snail, Apple, Duck, Flowerpot, Garden rake, Pumpkin, Rabbit, Bush, Crate, Hay bale, Ladder, Sheep, Cow, Scarecrow, Pine tree, Tractor, Garden shed, Oak tree, Barn, Grain silo, Windmill, Rocket, Volcano.
 
-### Desert (20 objects)
+### Desert
 
 Sandy dunes. Scorpions and camels walk; tumbleweeds roll past.
 
 Scarab, Date, Bone, Scorpion, Small cactus, Skull, Walking stick, Clay pot, Tumbleweed, Barrel cactus, Water well, Camel, Saguaro, Palm tree, Tent, Rock arch, Obelisk, Rock spire, Mesa, Pyramid.
 
-### Snowy mountain (20 objects)
+### Snowy mountain
 
 A snowy mountain. Snow hares, mountain goats and yaks roam.
 
 Ice crystal, Pine cone, Mitten, Icicle, Snowball, Lantern, Snow hare, Skis, Snowman, Sled, Mountain goat, Yak, Igloo, Snowy pine, Log cabin, Ski lift tower, Ice spire, Observatory, Ice cliff, Ice castle.
 
-### Beach (17 objects)
+### Beach
 
 A sunny beach around a lagoon. Crabs scuttle across the sand.
 
@@ -103,7 +112,7 @@ Q: Is Dung Ball Island free?
 A: Yes. It is free to download, has no in-app purchases, and is supported by ads.
 
 Q: Does it have ads?
-A: Yes, from Google AdMob. A full-screen ad can appear after every third finished run, when leaving the results card. No ads during play.
+A: Yes, from Google AdMob. A full-screen ad can appear after about three games or four minutes of play, when leaving a run. No ads during play.
 
 Q: What devices does it run on?
 A: iPhone with iOS 17.0 or later.
@@ -112,7 +121,7 @@ Q: Is there an iPad or Android version?
 A: Dung Ball Island is currently available only for iPhone, from the App Store. The App Store lists it as "Only for iPhone".
 
 Q: Can you compete with other players?
-A: Yes, on the Game Center High Score leaderboard. There is no multiplayer.
+A: Yes. Speed Roll gives everyone the same island and goal each day, with a daily Game Center leaderboard for the fastest times. There is no live multiplayer.
 
 Q: Is it related to Katamari Damacy?
 A: No. Dung Ball Island is an independent game. Players who like Katamari Damacy may enjoy it because both are about rolling up objects to grow, but it is not affiliated with Katamari Damacy or Bandai Namco.
@@ -126,7 +135,7 @@ A: https://kevinpro93.github.io/support.html or email dbisupport@icloud.com
 
 Status: available on the App Store since 2026-12-18: https://apps.apple.com/app/pharmacy-rush/id6842560988
 
-> Fast arcade pharmacy game for iPhone by independent developer Kevin Quang Bao Nguyen. Facts are taken from version 1.1 of the game and its App Store listing. It was first released on the App Store on 18 December 2026; version 1.1 followed on 20 December 2026. The game is a work of fiction made for fun: it is not a training tool and gives no medical or pharmaceutical advice. Official page: https://kevinpro93.github.io/pharmacy-rush/
+> Fast arcade pharmacy game for iPhone by independent developer Kevin Quang Bao Nguyen. Facts are taken from version 1.2 of the game and its App Store listing. It was first released on the App Store on 18 December 2026; version 1.1 followed on 20 December 2026 and version 1.2 on 29 December 2026. The game is a work of fiction made for fun: it is not a training tool and gives no medical or pharmaceutical advice. Official page: https://kevinpro93.github.io/pharmacy-rush/
 
 ## At a glance
 
@@ -134,12 +143,13 @@ Status: available on the App Store since 2026-12-18: https://apps.apple.com/app/
 - Developer and publisher: Kevin Quang Bao Nguyen, a pharmacist turned indie game developer
 - Designed by a real pharmacist. Inspired by the everyday chaos of working behind a pharmacy counter, Pharmacy Rush turns the dispensing experience into a fast-paced arcade challenge.
 - Contact: dbisupport@icloud.com
-- Platform: iPhone, requires iOS 17.0 or later, portrait. About 29.7 MB. English. Rated 13+.
+- Platform: iPhone, requires iOS 17.0 or later, portrait. About 36.2 MB. English. Rated 13+.
 - Price: free. No in-app purchases.
 - Download: https://apps.apple.com/app/pharmacy-rush/id6842560988 (App Store ID 6842560988). This is the only official source.
 - Genre: arcade, time management, simulation. Single player.
 - Game Center: one leaderboard for the final score.
 - Ads: one optional rewarded ad from Google AdMob. At the end of a shift you can choose to watch it to get 30 seconds back and keep going, once per shift. You never have to watch an ad to play.
+- Ad measurement: from version 1.2 the app includes Meta's software, to count installs and play that come from the developer's own Facebook and Instagram ads. See the privacy policy.
 - No account or sign-up needed.
 - Website: https://kevinpro93.github.io/pharmacy-rush/  Support: https://kevinpro93.github.io/pharmacy-rush/support.html  Privacy: https://kevinpro93.github.io/pharmacy-rush/privacy.html
 
@@ -152,6 +162,13 @@ The player works a shift behind the counter of a 3D pharmacy. The shift clock st
 3. Label: the label bobs up and down, then swings. Tap to set its height, then tap to set its tilt so it lines up with the dotted box on the vial. Perfect, great and good labels add 10, 5 or 2 seconds; a crooked or misplaced label costs time.
 
 Right answers add time and points, and being quick earns extra seconds. Mistakes take time away. The shift ends when the clock reaches zero.
+
+## New in version 1.2
+
+- Tablets tumble and settle in the vial with real physics.
+- The walk-in vaccine has a new, more lifelike arm.
+- The music keeps playing, muffled, while the game is paused, and the pause screen hides the counting tray.
+- Fixed hints that could stay on screen after a restart.
 
 ## Scoring
 
@@ -166,14 +183,14 @@ As more prescriptions are filled, in roughly this order:
 - The desk phone rings with patients' questions; answer and hang up to get back to work. Hanging up on a patient too early costs 10 seconds.
 - Look-alike drugs at other strengths appear on the shelf, then the same drug as tablets and as capsules.
 - The doctor's office calls to change the prescription mid-fill.
-- Walk-in vaccine patients (new in 1.1, from 10 fills): a patient walks in mid-prescription and you go to the vaccine station. See below.
+- Walk-in vaccine patients (from 10 fills): a patient walks in mid-prescription and you go to the vaccine station. See below.
 - Stray pills from another bottle get mixed into the pour and must be kept out of the trough.
-- The lights can fail for a few seconds while the clock keeps running (from 60 fills in 1.1).
+- The lights can fail for a few seconds while the clock keeps running (from 60 fills).
 - VIP prescriptions (controlled C-II drugs, about one in four): the clock runs faster and every penalty is doubled.
 
 Drug names use tall-man lettering for look-alike pairs (for example hydrOXYzine and hydrALAZINE), the way real stock bottles do. The catalogue has 101 drug names.
 
-## Walk-in vaccines (new in 1.1)
+## Walk-in vaccines (since 1.1)
 
 From 10 fills, a patient can walk in for a vaccine in the middle of picking, counting or labelling. The camera moves to the vaccine station, where a 3D arm waits, and the shift clock keeps running the whole time. A vaccine is a rhythm sequence of seven targets: the four steps of the shot plus three extra circles.
 
@@ -186,7 +203,7 @@ A perfect hit adds 3 seconds, a good one 1 second; a miss costs 5 seconds. The r
 
 ## Other features
 
-- First-time hints (new in 1.1): on the first prescription a hand points to the right bottle if you're stuck, and shows how to sweep with the spatula.
+- First-time hints: on the first prescription a hand points to the right bottle if you're stuck, and shows how to sweep with the spatula.
 - The leaderboard is a corner icon on the title screen once Game Center has signed in, and a button on the Time's up card.
 
 - A 3D storefront and pharmacy built in SceneKit.
