@@ -37,29 +37,31 @@
       "keywords": "dung beetle game, ball rolling game, object collecting game, 3D rolling game, casual arcade game, free iPhone game",
       "tagline": "Small Beetle. BIG Adventure.",
       "summary": "A 3D ball-rolling game for iPhone: push your dung ball over anything smaller than it, grow from seeds and snails to cows, cars and the volcano, on a new island every run.",
-      "description": "Dung Ball Island is a free 3D ball-rolling and object-collecting game for iPhone. You are a dung beetle pushing a ball: anything smaller than the ball sticks to it, so it grows from 15 cm, rolling up seeds and pebbles, to big enough to roll up lighthouses, pyramids, skyscrapers and the volcano. Every run builds a new island with a town, countryside, a desert, a snowy mountain and a beach.",
+      "description": "Dung Ball Island is a free 3D ball-rolling and object-collecting game for iPhone. You are a dung beetle pushing a ball: anything smaller than the ball sticks to it, so it grows from 15 cm, rolling up seeds and pebbles, to big enough to roll up lighthouses, pyramids, skyscrapers and the volcano. Every run builds a new island with a city, countryside, a desert, a snowy mountain and a beach.",
       "icon": "/assets/icon-512.png",
       "iconSmall": "/assets/img/icon-160",
-      "cardImage": "/assets/img/v12-giant",
-      "cardImageAlt": "A huge ball stuck with barns and houses rolls across the island towards a volcano.",
+      "cardImage": "/assets/img/v13-giant",
+      "cardImageAlt": "A colossal ball with skyscrapers and houses stuck to it towers over the whole island.",
       "screenshots": [
-        "/assets/img/v12-tiny-804.jpg",
-        "/assets/img/v12-city-804.jpg",
-        "/assets/img/v12-country-804.jpg",
-        "/assets/img/v12-beach-804.jpg",
-        "/assets/img/v12-desert-804.jpg",
-        "/assets/img/v12-snow-804.jpg",
-        "/assets/img/v12-giant-804.jpg",
-        "/assets/img/v12-collection-804.jpg"
+        "/assets/img/v13-tiny-804.jpg",
+        "/assets/img/v13-giant-804.jpg",
+        "/assets/img/v13-city-804.jpg",
+        "/assets/img/v13-country-804.jpg",
+        "/assets/img/v13-houses-804.jpg",
+        "/assets/img/v13-island-804.jpg",
+        "/assets/img/v13-snow-804.jpg",
+        "/assets/img/v13-beach-804.jpg",
+        "/assets/img/v13-museum-804.jpg",
+        "/assets/img/v13-desert-804.jpg"
       ],
       "support": "/support.html",
       "privacy": "/privacy.html",
       "facts": "/dung-ball-island/facts.md",
       "llms": [
         "Free 3D ball-rolling and object-collecting game for iPhone (iOS 17.0 or later). About 25.7 MB, English, rated 4+. Released 16 December 2026; current version 1.2 (30 December 2026).",
-        "No in-app purchases. Supported by Google AdMob ads: a full-screen ad can appear after about three games or four minutes of play, never during play; players can also choose to watch an ad to continue a run once for 15 extra seconds.",
-        "Modes: Speed Roll (new in 1.2: reach the day's goal size as fast as you can, same island and goal for everyone, daily Game Center leaderboard), Challenge Mode (60 seconds: Easy 2 m, Normal 3 m, Hard 5 m) and Free Roll (3 minutes, no goal).",
-        "Five areas (town, countryside, desert, snowy mountain, beach), each with its own music, with more than 180 kinds of objects to roll up, plus people. Challenge Mode and Free Roll build a new island every run. A Collection book keeps what you've found (new in 1.2).",
+        "No in-app purchases. Supported by Google AdMob ads: a full-screen ad can appear after about three games or four minutes of play, never during play; players can also choose to watch an ad to continue a Free Roll once per run for 30 extra seconds.",
+        "Modes: Speed Roll (reach the day's goal size as fast as you can, same island and goal for everyone, daily Game Center leaderboard), Challenge Mode (60 seconds: Easy 2 m, Normal 3 m, Hard 5 m) and Free Roll (3 minutes, no goal).",
+        "Five areas (city, countryside, desert, snowy mountain, beach), each with its own music, with more than 500 kinds of things to roll up. Challenge Mode and Free Roll build a new island every run. New in 1.3: hills, bridges and water to roll through, stacks that topple, and a Collection that is a museum with every find in 3D.",
         "Rollers: play as the Classic black beetle or unlock others, including Silver, Gold and a rare Spider that moves faster in every direction but cannot dash. How each one unlocks is left for players to discover.",
         "Controls: drag to steer, flick up to dash, keep pushing to climb things no taller than the ball, scrub up and down to charge, double tap to turn around, press and hold to look around.",
         "No account needed. Not affiliated with Katamari Damacy or Bandai Namco; it shares the general idea of rolling up objects to grow."
@@ -73,11 +75,11 @@
       "ctaButton": "Start rolling, free",
       "mediaVersion": "1.2",
       "video": {
-        "src": "/assets/img/gameplay.mp4",
-        "poster": "/assets/img/gameplay-poster.jpg",
-        "duration": "PT28S",
-        "uploadDate": "2026-12-24T00:00:00-05:00",
-        "description": "28 seconds of Dung Ball Island version 1.2 gameplay: a beetle rolls a ball through a town, fields, a beach, snow and desert, growing from 15 centimetres to 40 metres across."
+        "src": "/assets/img/v13-gameplay.mp4",
+        "poster": "/assets/img/v13-gameplay-poster.jpg",
+        "duration": "PT26S",
+        "uploadDate": "2027-01-01T00:00:00-05:00",
+        "description": "26 seconds of Dung Ball Island version 1.3 gameplay: a beetle starts with a tiny ball, rolls up cans, crowds and houses, and grows until the ball towers over the island."
       },
       "copy": {
         "new-tag": {
