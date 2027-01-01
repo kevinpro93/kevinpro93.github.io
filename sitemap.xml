@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://kevinpro93.github.io/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://kevinpro93.github.io/dung-ball-island/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image><image:loc>https://kevinpro93.github.io/assets/img/v12-tiny-804.jpg</image:loc></image:image>
     <image:image><image:loc>https://kevinpro93.github.io/assets/img/v12-city-804.jpg</image:loc></image:image>
     <image:image><image:loc>https://kevinpro93.github.io/assets/img/v12-country-804.jpg</image:loc></image:image>
@@ -18,22 +18,29 @@
   </url>
   <url>
     <loc>https://kevinpro93.github.io/support.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://kevinpro93.github.io/privacy.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://kevinpro93.github.io/pharmacy-rush/</loc>
-    <lastmod>2026-12-30</lastmod>
-    <image:image><image:loc>https://kevinpro93.github.io/assets/pharmacy-rush/v12-count-804.jpg</image:loc></image:image>
-    <image:image><image:loc>https://kevinpro93.github.io/assets/pharmacy-rush/v12-nine-bottles-804.jpg</image:loc></image:image>
-    <image:image><image:loc>https://kevinpro93.github.io/assets/pharmacy-rush/v12-vaccine-804.jpg</image:loc></image:image>
+    <lastmod>2026-12-31</lastmod>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/pharmacy-rush/v13-shelf-804.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/pharmacy-rush/v13-count-804.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/pharmacy-rush/v13-label-804.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/pharmacy-rush/v13-fridge-804.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/pharmacy-rush/v13-fridge-label-804.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/pharmacy-rush/v13-goal-complete-804.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/pharmacy-rush/v13-vaccine-804.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/pharmacy-rush/v13-phone-804.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/pharmacy-rush/v13-lights-out-804.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/pharmacy-rush/v13-times-up-804.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://kevinpro93.github.io/pharmacy-rush/support.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://kevinpro93.github.io/pharmacy-rush/privacy.html</loc>

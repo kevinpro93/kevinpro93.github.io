@@ -267,11 +267,17 @@ body.theme-pharmacy-rush .facts li:not(:last-child)::after { content: "·"; marg
 .head-row h2, .head-row .intro { margin: 0; }
 .crop { overflow: hidden; border-radius: 24px; background: #e6ebed; }
 .crop img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
-.crop-shelf img { object-position: 50% 66%; }
-.crop-count img { object-position: 50% 52%; }
-.crop-label img { object-position: 50% 53%; }
-.crop-vaccine img { aspect-ratio: 1; object-position: 50% 61%; }
+.crop-shelf img { object-position: 50% 52%; }
+.crop-count img { object-position: 50% 71%; }
+.crop-label img { object-position: 50% 67%; }
+.crop-vaccine img { aspect-ratio: 1; object-position: 50% 54%; }
+.crop-fridge img { aspect-ratio: 4 / 5; object-position: 50% 89%; }
+.crop-sticker { margin-top: 32px; }
+.crop-sticker img { aspect-ratio: 16 / 10; object-position: 50% 67%; }
+.crop-goal img { object-position: 50% 12%; }
+.crop-record img { object-position: 50% 17%; }
 .closeups { list-style: none; padding: 0; margin: 44px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+.closeups.two { grid-template-columns: 1fr 1fr; }
 .closeups h3 { font-size: 1.45rem; margin: 20px 0 6px; }
 .closeups p { color: var(--ink-2); margin: 0; }
 
@@ -290,6 +296,7 @@ body.theme-pharmacy-rush .facts li:not(:last-child)::after { content: "·"; marg
 /* New in this version */
 .spotlight { background: #fff; }
 .spotlight-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+.spotlight-grid.flip > :first-child { order: 2; }
 .spotlight .new-tag { margin-bottom: 14px; }
 
 .score { background: #1f4e9c; color: #fff; text-align: center; }
@@ -308,7 +315,8 @@ body.theme-pharmacy-rush .final { padding-bottom: 148px; }
   body.theme-pharmacy-rush section { padding: 60px 0; }
   body.theme-pharmacy-rush .hero { padding: 24px 0 0; }
   body.theme-pharmacy-rush .hero-copy { padding: 0 0 20px; }
-  .head-row, .closeups, .night-grid, .spotlight-grid { grid-template-columns: 1fr; }
+  .head-row, .closeups, .closeups.two, .night-grid, .spotlight-grid { grid-template-columns: 1fr; }
+  .spotlight-grid.flip > :first-child { order: 0; }
   .closeups { gap: 36px; margin-top: 28px; }
   .night-grid { gap: 40px; }
   .night-art { height: 360px; max-width: 420px; width: 100%; margin: 0 auto -60px; }
