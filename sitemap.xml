@@ -2,23 +2,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://kevinpro93.github.io/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://kevinpro93.github.io/dung-ball-island/</loc>
-    <lastmod>2026-12-30</lastmod>
-    <image:image><image:loc>https://kevinpro93.github.io/assets/img/v12-tiny-804.jpg</image:loc></image:image>
-    <image:image><image:loc>https://kevinpro93.github.io/assets/img/v12-city-804.jpg</image:loc></image:image>
-    <image:image><image:loc>https://kevinpro93.github.io/assets/img/v12-country-804.jpg</image:loc></image:image>
-    <image:image><image:loc>https://kevinpro93.github.io/assets/img/v12-beach-804.jpg</image:loc></image:image>
-    <image:image><image:loc>https://kevinpro93.github.io/assets/img/v12-desert-804.jpg</image:loc></image:image>
-    <image:image><image:loc>https://kevinpro93.github.io/assets/img/v12-snow-804.jpg</image:loc></image:image>
-    <image:image><image:loc>https://kevinpro93.github.io/assets/img/v12-giant-804.jpg</image:loc></image:image>
-    <image:image><image:loc>https://kevinpro93.github.io/assets/img/v12-collection-804.jpg</image:loc></image:image>
+    <lastmod>2027-01-01</lastmod>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/img/v13-tiny-804.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/img/v13-giant-804.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/img/v13-city-804.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/img/v13-country-804.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/img/v13-houses-804.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/img/v13-island-804.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/img/v13-snow-804.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/img/v13-beach-804.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/img/v13-museum-804.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kevinpro93.github.io/assets/img/v13-desert-804.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://kevinpro93.github.io/support.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://kevinpro93.github.io/privacy.html</loc>
@@ -26,17 +28,17 @@
   </url>
   <url>
     <loc>https://kevinpro93.github.io/pharmacy-rush/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://kevinpro93.github.io/assets/pharmacy-rush/v12-count-804.jpg</image:loc></image:image>
     <image:image><image:loc>https://kevinpro93.github.io/assets/pharmacy-rush/v12-nine-bottles-804.jpg</image:loc></image:image>
     <image:image><image:loc>https://kevinpro93.github.io/assets/pharmacy-rush/v12-vaccine-804.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://kevinpro93.github.io/pharmacy-rush/support.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://kevinpro93.github.io/pharmacy-rush/privacy.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
 </urlset>
